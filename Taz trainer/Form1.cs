@@ -1396,26 +1396,6 @@ namespace Taz_trainer
             }
         }
 
-        private void speedHack_CheckedChanged(object sender, EventArgs e)
-        {
-            if (this.spitHack.Checked == true)
-            {
-                //set spin speed hack
-                byte[] bytes = { 0xC7, 0x46, 0x28, 0x00, 0x00, 0x80, 0x3F, 0xEB, 0x18, 0x90, 0x90 };
-                checkAndWrite((IntPtr)0x00462397, bytes, bytes.Length, new IntPtr());
-
-                message("Spin Hack: On");
-            }
-            else
-            {
-                //restore normal spin speed check
-                byte[] bytes = { 0xD9, 0x46, 0x28, 0xD8, 0x5E, 0x24, 0xDF, 0xE0, 0xF6, 0xC4, 0x01 };
-                checkAndWrite((IntPtr)0x00462397, bytes, bytes.Length, new IntPtr());
-
-                message("Spin Hack: Off");
-            }
-        }
-
         private void spitHack_CheckedChanged(object sender, EventArgs e)
         {
             if (this.spitHack.Checked == true)

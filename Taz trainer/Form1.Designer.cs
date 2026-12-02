@@ -714,7 +714,7 @@
             this.spitHack.TabIndex = 60;
             this.spitHack.Text = "       BkSp    Snowball Hack";
             this.spitHack.UseVisualStyleBackColor = false;
-            this.spitHack.CheckedChanged += new System.EventHandler(this.speedHack_CheckedChanged);
+            this.spitHack.CheckedChanged += new System.EventHandler(this.spitHack_CheckedChanged);
             // 
             // hacksTrainerGroup
             // 
