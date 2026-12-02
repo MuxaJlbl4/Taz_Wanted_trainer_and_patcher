@@ -116,8 +116,12 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
+    <None Include="Resources\anvilgang.pc" />
+    <None Include="Resources\ape.pc" />
+    <None Include="Resources\catcher.pc" />
     <None Include="Resources\cheats.pc" />
     <None Include="Resources\cheatssounds.pc" />
+    <None Include="Resources\taskforce.pc" />
     <None Include="Resources\taz.dat" />
     <None Include="Resources\TazWanted.sav" />
   </ItemGroup>
@@ -156,6 +160,7 @@
     <None Include="Resources\sky.png" />
     <None Include="Resources\tasmania_main.png" />
     <None Include="Resources\tasmania_second.png" />
+    <None Include="Resources\tribalguy.pc" />
     <None Include="Resources\west_main.png" />
     <None Include="Resources\west_second.png" />
     <None Include="Resources\westset_main.png" />

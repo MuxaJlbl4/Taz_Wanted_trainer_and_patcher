@@ -70,6 +70,26 @@ namespace Taz_trainer.Properties {
         }
         
         /// <summary>
+        ///   Looks up a localized resource of type System.Byte[].
+        /// </summary>
+        public static byte[] anvilgang {
+            get {
+                object obj = ResourceManager.GetObject("anvilgang", resourceCulture);
+                return ((byte[])(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Byte[].
+        /// </summary>
+        public static byte[] ape {
+            get {
+                object obj = ResourceManager.GetObject("ape", resourceCulture);
+                return ((byte[])(obj));
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
         public static System.Drawing.Bitmap aqua_main {
@@ -95,6 +115,16 @@ namespace Taz_trainer.Properties {
         public static System.IO.UnmanagedMemoryStream cameraclick {
             get {
                 return ResourceManager.GetStream("cameraclick", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Byte[].
+        /// </summary>
+        public static byte[] catcher {
+            get {
+                object obj = ResourceManager.GetObject("catcher", resourceCulture);
+                return ((byte[])(obj));
             }
         }
         
@@ -400,6 +430,16 @@ namespace Taz_trainer.Properties {
         }
         
         /// <summary>
+        ///   Looks up a localized resource of type System.Byte[].
+        /// </summary>
+        public static byte[] taskforce {
+            get {
+                object obj = ResourceManager.GetObject("taskforce", resourceCulture);
+                return ((byte[])(obj));
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
         public static System.Drawing.Bitmap tasmania_main {
@@ -445,6 +485,16 @@ namespace Taz_trainer.Properties {
         public static byte[] TazWanted {
             get {
                 object obj = ResourceManager.GetObject("TazWanted", resourceCulture);
+                return ((byte[])(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Byte[].
+        /// </summary>
+        public static byte[] tribalguy {
+            get {
+                object obj = ResourceManager.GetObject("tribalguy", resourceCulture);
                 return ((byte[])(obj));
             }
         }

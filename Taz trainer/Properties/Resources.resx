@@ -268,4 +268,19 @@
   <data name="zoohub_second_beta" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\zoohub_second_beta.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="anvilgang" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\anvilgang.pc;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="ape" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ape.pc;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="catcher" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\catcher.pc;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="taskforce" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\taskforce.pc;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tribalguy" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tribalguy.pc;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
 </root>

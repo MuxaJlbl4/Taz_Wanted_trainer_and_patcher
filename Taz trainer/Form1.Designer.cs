@@ -30,63 +30,66 @@
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(form));
-            System.Windows.Forms.ListViewGroup listViewGroup3 = new System.Windows.Forms.ListViewGroup("ACME Costumes", System.Windows.Forms.HorizontalAlignment.Left);
-            System.Windows.Forms.ListViewGroup listViewGroup4 = new System.Windows.Forms.ListViewGroup("Characters", System.Windows.Forms.HorizontalAlignment.Left);
-            System.Windows.Forms.ListViewItem listViewItem56 = new System.Windows.Forms.ListViewItem("Agent", "Agent.png");
-            System.Windows.Forms.ListViewItem listViewItem57 = new System.Windows.Forms.ListViewItem("Bandit", "Bandit.png");
-            System.Windows.Forms.ListViewItem listViewItem58 = new System.Windows.Forms.ListViewItem("Construction Worker", "Construction Worker.png");
-            System.Windows.Forms.ListViewItem listViewItem59 = new System.Windows.Forms.ListViewItem("Explorer", "Explorer.png");
-            System.Windows.Forms.ListViewItem listViewItem60 = new System.Windows.Forms.ListViewItem("Indy", "Indy.png");
-            System.Windows.Forms.ListViewItem listViewItem61 = new System.Windows.Forms.ListViewItem("Miner", "Miner.png");
-            System.Windows.Forms.ListViewItem listViewItem62 = new System.Windows.Forms.ListViewItem("Ninja", "Ninja.png");
-            System.Windows.Forms.ListViewItem listViewItem63 = new System.Windows.Forms.ListViewItem("Rappa", "Rappa.png");
-            System.Windows.Forms.ListViewItem listViewItem64 = new System.Windows.Forms.ListViewItem("Reindeer", "Reindeer.png");
-            System.Windows.Forms.ListViewItem listViewItem65 = new System.Windows.Forms.ListViewItem("Sheriff", "Sheriff.png");
-            System.Windows.Forms.ListViewItem listViewItem66 = new System.Windows.Forms.ListViewItem("Skater", "Skater.png");
-            System.Windows.Forms.ListViewItem listViewItem67 = new System.Windows.Forms.ListViewItem("Snowboarder", "Snowboard.png");
-            System.Windows.Forms.ListViewItem listViewItem68 = new System.Windows.Forms.ListViewItem("Stuntman", "Stuntman.png");
-            System.Windows.Forms.ListViewItem listViewItem69 = new System.Windows.Forms.ListViewItem("Surfer", "Surfer.png");
-            System.Windows.Forms.ListViewItem listViewItem70 = new System.Windows.Forms.ListViewItem("SWAT", "Swat.png");
-            System.Windows.Forms.ListViewItem listViewItem71 = new System.Windows.Forms.ListViewItem("Tarzan", "Tarzan.png");
-            System.Windows.Forms.ListViewItem listViewItem72 = new System.Windows.Forms.ListViewItem("Trippy", "Trippy.png");
-            System.Windows.Forms.ListViewItem listViewItem73 = new System.Windows.Forms.ListViewItem("Werewolf", "Werewolf.png");
-            System.Windows.Forms.ListViewItem listViewItem74 = new System.Windows.Forms.ListViewItem("Xmas", "Xmas.png");
-            System.Windows.Forms.ListViewItem listViewItem75 = new System.Windows.Forms.ListViewItem("Alligator", "Alligator.png");
-            System.Windows.Forms.ListViewItem listViewItem76 = new System.Windows.Forms.ListViewItem("Ape Pirate", "Ape Pirate.png");
-            System.Windows.Forms.ListViewItem listViewItem77 = new System.Windows.Forms.ListViewItem("Bandit Cowboy", "Bandit Cowboy.png");
-            System.Windows.Forms.ListViewItem listViewItem78 = new System.Windows.Forms.ListViewItem("Bandit Miner", "Bandit Miner.png");
-            System.Windows.Forms.ListViewItem listViewItem79 = new System.Windows.Forms.ListViewItem("Beaky Buzzard", "Beaky Buzzard.png");
-            System.Windows.Forms.ListViewItem listViewItem80 = new System.Windows.Forms.ListViewItem("Beaky Parrot", "Beaky Parrot.png");
-            System.Windows.Forms.ListViewItem listViewItem81 = new System.Windows.Forms.ListViewItem("Bear Brown", "Bear Brown.png");
-            System.Windows.Forms.ListViewItem listViewItem82 = new System.Windows.Forms.ListViewItem("Bear Polar", "Bear Polar.png");
-            System.Windows.Forms.ListViewItem listViewItem83 = new System.Windows.Forms.ListViewItem("Bot Builder", "Bot Builder.png");
-            System.Windows.Forms.ListViewItem listViewItem84 = new System.Windows.Forms.ListViewItem("Bot Miner", "Bot Miner.png");
-            System.Windows.Forms.ListViewItem listViewItem85 = new System.Windows.Forms.ListViewItem("Bot Security", "Bot Security.png");
-            System.Windows.Forms.ListViewItem listViewItem86 = new System.Windows.Forms.ListViewItem("Builder", "Builder.png");
-            System.Windows.Forms.ListViewItem listViewItem87 = new System.Windows.Forms.ListViewItem("Catcher", "Catcher.png");
-            System.Windows.Forms.ListViewItem listViewItem88 = new System.Windows.Forms.ListViewItem("Daffy Duck", "Daffy Duck.png");
-            System.Windows.Forms.ListViewItem listViewItem89 = new System.Windows.Forms.ListViewItem("Dog Monster", "Dog Monster.png");
-            System.Windows.Forms.ListViewItem listViewItem90 = new System.Windows.Forms.ListViewItem("Dog Security", "Dog Security.png");
-            System.Windows.Forms.ListViewItem listViewItem91 = new System.Windows.Forms.ListViewItem("Elephant", "Elephant.png");
-            System.Windows.Forms.ListViewItem listViewItem92 = new System.Windows.Forms.ListViewItem("Elmer Fudd", "Elmer Fudd.png");
-            System.Windows.Forms.ListViewItem listViewItem93 = new System.Windows.Forms.ListViewItem("Glover Ball", "Glover Ball.png");
-            System.Windows.Forms.ListViewItem listViewItem94 = new System.Windows.Forms.ListViewItem("Gossamer", "Gossamer.png");
-            System.Windows.Forms.ListViewItem listViewItem95 = new System.Windows.Forms.ListViewItem("Guard Green", "Guard Green.png");
-            System.Windows.Forms.ListViewItem listViewItem96 = new System.Windows.Forms.ListViewItem("Guard Red", "Guard Red.png");
-            System.Windows.Forms.ListViewItem listViewItem97 = new System.Windows.Forms.ListViewItem("Monkey", "Monkey.png");
-            System.Windows.Forms.ListViewItem listViewItem98 = new System.Windows.Forms.ListViewItem("Mouse", "Mouse.png");
-            System.Windows.Forms.ListViewItem listViewItem99 = new System.Windows.Forms.ListViewItem("Nasty Canasta", "Nasty Canasta.png");
-            System.Windows.Forms.ListViewItem listViewItem100 = new System.Windows.Forms.ListViewItem("Shark", "Shark.png");
-            System.Windows.Forms.ListViewItem listViewItem101 = new System.Windows.Forms.ListViewItem("Shedevil", "Shedevil.png");
-            System.Windows.Forms.ListViewItem listViewItem102 = new System.Windows.Forms.ListViewItem("Sylvester the Cat", "Sylvester the Cat.png");
-            System.Windows.Forms.ListViewItem listViewItem103 = new System.Windows.Forms.ListViewItem("Taz", "Taz.png");
-            System.Windows.Forms.ListViewItem listViewItem104 = new System.Windows.Forms.ListViewItem("Tribal Chief", "Tribal Chief.png");
-            System.Windows.Forms.ListViewItem listViewItem105 = new System.Windows.Forms.ListViewItem("Tweety", "Tweety.png");
-            System.Windows.Forms.ListViewItem listViewItem106 = new System.Windows.Forms.ListViewItem("Tweety Mecha", "Tweety Mecha.png");
-            System.Windows.Forms.ListViewItem listViewItem107 = new System.Windows.Forms.ListViewItem("Whack-in-a-Box", "Whack-in-a-Box.png");
-            System.Windows.Forms.ListViewItem listViewItem108 = new System.Windows.Forms.ListViewItem("Wile E. Coyote", "Wile E. Coyote.png");
-            System.Windows.Forms.ListViewItem listViewItem109 = new System.Windows.Forms.ListViewItem("Yosemite Sam", "Yosemite Sam.png");
-            System.Windows.Forms.ListViewItem listViewItem110 = new System.Windows.Forms.ListViewItem("Yosemite Sam Tycoon", "Yosemite Sam Tycoon.png");
+            System.Windows.Forms.ListViewItem listViewItem1 = new System.Windows.Forms.ListViewItem("Agent", "Agent.png");
+            System.Windows.Forms.ListViewItem listViewItem2 = new System.Windows.Forms.ListViewItem("Bandit", "Bandit.png");
+            System.Windows.Forms.ListViewItem listViewItem3 = new System.Windows.Forms.ListViewItem("Construction Worker", "Construction Worker.png");
+            System.Windows.Forms.ListViewItem listViewItem4 = new System.Windows.Forms.ListViewItem("Explorer", "Explorer.png");
+            System.Windows.Forms.ListViewItem listViewItem5 = new System.Windows.Forms.ListViewItem("Indy", "Indy.png");
+            System.Windows.Forms.ListViewItem listViewItem6 = new System.Windows.Forms.ListViewItem("Miner", "Miner.png");
+            System.Windows.Forms.ListViewItem listViewItem7 = new System.Windows.Forms.ListViewItem("Ninja", "Ninja.png");
+            System.Windows.Forms.ListViewItem listViewItem8 = new System.Windows.Forms.ListViewItem("Rappa", "Rappa.png");
+            System.Windows.Forms.ListViewItem listViewItem9 = new System.Windows.Forms.ListViewItem("Reindeer", "Reindeer.png");
+            System.Windows.Forms.ListViewItem listViewItem10 = new System.Windows.Forms.ListViewItem("Sheriff", "Sheriff.png");
+            System.Windows.Forms.ListViewItem listViewItem11 = new System.Windows.Forms.ListViewItem("Skater", "Skater.png");
+            System.Windows.Forms.ListViewItem listViewItem12 = new System.Windows.Forms.ListViewItem("Snowboarder", "Snowboard.png");
+            System.Windows.Forms.ListViewItem listViewItem13 = new System.Windows.Forms.ListViewItem("Stuntman", "Stuntman.png");
+            System.Windows.Forms.ListViewItem listViewItem14 = new System.Windows.Forms.ListViewItem("Surfer", "Surfer.png");
+            System.Windows.Forms.ListViewItem listViewItem15 = new System.Windows.Forms.ListViewItem("SWAT", "Swat.png");
+            System.Windows.Forms.ListViewItem listViewItem16 = new System.Windows.Forms.ListViewItem("Tarzan", "Tarzan.png");
+            System.Windows.Forms.ListViewItem listViewItem17 = new System.Windows.Forms.ListViewItem("Trippy", "Trippy.png");
+            System.Windows.Forms.ListViewItem listViewItem18 = new System.Windows.Forms.ListViewItem("Werewolf", "Werewolf.png");
+            System.Windows.Forms.ListViewItem listViewItem19 = new System.Windows.Forms.ListViewItem("Xmas", "Xmas.png");
+            System.Windows.Forms.ListViewItem listViewItem20 = new System.Windows.Forms.ListViewItem("Alligator", "Alligator.png");
+            System.Windows.Forms.ListViewItem listViewItem21 = new System.Windows.Forms.ListViewItem("Anvil Gang", "Anvil Gang.png");
+            System.Windows.Forms.ListViewItem listViewItem22 = new System.Windows.Forms.ListViewItem("Ape", "Ape.png");
+            System.Windows.Forms.ListViewItem listViewItem23 = new System.Windows.Forms.ListViewItem("Ape Pirate", "Ape Pirate.png");
+            System.Windows.Forms.ListViewItem listViewItem24 = new System.Windows.Forms.ListViewItem("Bandit Cowboy", "Bandit Cowboy.png");
+            System.Windows.Forms.ListViewItem listViewItem25 = new System.Windows.Forms.ListViewItem("Bandit Miner", "Bandit Miner.png");
+            System.Windows.Forms.ListViewItem listViewItem26 = new System.Windows.Forms.ListViewItem("Beaky Buzzard", "Beaky Buzzard.png");
+            System.Windows.Forms.ListViewItem listViewItem27 = new System.Windows.Forms.ListViewItem("Beaky Parrot", "Beaky Parrot.png");
+            System.Windows.Forms.ListViewItem listViewItem28 = new System.Windows.Forms.ListViewItem("Bear Brown", "Bear Brown.png");
+            System.Windows.Forms.ListViewItem listViewItem29 = new System.Windows.Forms.ListViewItem("Bear Polar", "Bear Polar.png");
+            System.Windows.Forms.ListViewItem listViewItem30 = new System.Windows.Forms.ListViewItem("Bot Builder", "Bot Builder.png");
+            System.Windows.Forms.ListViewItem listViewItem31 = new System.Windows.Forms.ListViewItem("Bot Miner", "Bot Miner.png");
+            System.Windows.Forms.ListViewItem listViewItem32 = new System.Windows.Forms.ListViewItem("Bot Security", "Bot Security.png");
+            System.Windows.Forms.ListViewItem listViewItem33 = new System.Windows.Forms.ListViewItem("Builder", "Builder.png");
+            System.Windows.Forms.ListViewItem listViewItem34 = new System.Windows.Forms.ListViewItem("Catcher", "Catcher.png");
+            System.Windows.Forms.ListViewItem listViewItem35 = new System.Windows.Forms.ListViewItem("Daffy Duck", "Daffy Duck.png");
+            System.Windows.Forms.ListViewItem listViewItem36 = new System.Windows.Forms.ListViewItem("Dog Monster", "Dog Monster.png");
+            System.Windows.Forms.ListViewItem listViewItem37 = new System.Windows.Forms.ListViewItem("Dog Security", "Dog Security.png");
+            System.Windows.Forms.ListViewItem listViewItem38 = new System.Windows.Forms.ListViewItem("Elephant", "Elephant.png");
+            System.Windows.Forms.ListViewItem listViewItem39 = new System.Windows.Forms.ListViewItem("Elmer Fudd", "Elmer Fudd.png");
+            System.Windows.Forms.ListViewItem listViewItem40 = new System.Windows.Forms.ListViewItem("Glover Ball", "Glover Ball.png");
+            System.Windows.Forms.ListViewItem listViewItem41 = new System.Windows.Forms.ListViewItem("Gossamer", "Gossamer.png");
+            System.Windows.Forms.ListViewItem listViewItem42 = new System.Windows.Forms.ListViewItem("Guard Green", "Guard Green.png");
+            System.Windows.Forms.ListViewItem listViewItem43 = new System.Windows.Forms.ListViewItem("Guard Red", "Guard Red.png");
+            System.Windows.Forms.ListViewItem listViewItem44 = new System.Windows.Forms.ListViewItem("Keeper", "Keeper.png");
+            System.Windows.Forms.ListViewItem listViewItem45 = new System.Windows.Forms.ListViewItem("Monkey", "Monkey.png");
+            System.Windows.Forms.ListViewItem listViewItem46 = new System.Windows.Forms.ListViewItem("Mouse", "Mouse.png");
+            System.Windows.Forms.ListViewItem listViewItem47 = new System.Windows.Forms.ListViewItem("Nasty Canasta", "Nasty Canasta.png");
+            System.Windows.Forms.ListViewItem listViewItem48 = new System.Windows.Forms.ListViewItem("Shark", "Shark.png");
+            System.Windows.Forms.ListViewItem listViewItem49 = new System.Windows.Forms.ListViewItem("Shedevil", "Shedevil.png");
+            System.Windows.Forms.ListViewItem listViewItem50 = new System.Windows.Forms.ListViewItem("Sylvester the Cat", "Sylvester the Cat.png");
+            System.Windows.Forms.ListViewItem listViewItem51 = new System.Windows.Forms.ListViewItem("Task Force", "Task Force.png");
+            System.Windows.Forms.ListViewItem listViewItem52 = new System.Windows.Forms.ListViewItem("Taz", "Taz.png");
+            System.Windows.Forms.ListViewItem listViewItem53 = new System.Windows.Forms.ListViewItem("Tribal Chief", "Tribal Chief.png");
+            System.Windows.Forms.ListViewItem listViewItem54 = new System.Windows.Forms.ListViewItem("Tribal Guy", "Tribal Guy.png");
+            System.Windows.Forms.ListViewItem listViewItem55 = new System.Windows.Forms.ListViewItem("Tweety", "Tweety.png");
+            System.Windows.Forms.ListViewItem listViewItem56 = new System.Windows.Forms.ListViewItem("Tweety Mecha", "Tweety Mecha.png");
+            System.Windows.Forms.ListViewItem listViewItem57 = new System.Windows.Forms.ListViewItem("Whack-in-a-Box", "Whack-in-a-Box.png");
+            System.Windows.Forms.ListViewItem listViewItem58 = new System.Windows.Forms.ListViewItem("Wile E. Coyote", "Wile E. Coyote.png");
+            System.Windows.Forms.ListViewItem listViewItem59 = new System.Windows.Forms.ListViewItem("Yosemite Sam", "Yosemite Sam.png");
+            System.Windows.Forms.ListViewItem listViewItem60 = new System.Windows.Forms.ListViewItem("Yosemite Sam Tycoon", "Yosemite Sam Tycoon.png");
             this.statusStrip = new System.Windows.Forms.StatusStrip();
             this.toolStripStatusLabel = new System.Windows.Forms.ToolStripStatusLabel();
             this.statusField = new System.Windows.Forms.ToolStripStatusLabel();
@@ -94,14 +97,13 @@
             this.tableLayoutPanelTrainer = new System.Windows.Forms.TableLayoutPanel();
             this.cheatsTrainerGroup = new System.Windows.Forms.GroupBox();
             this.tableLayoutPanelTrainer1 = new System.Windows.Forms.TableLayoutPanel();
-            this.spitHack = new System.Windows.Forms.CheckBox();
             this.gameSpeed = new System.Windows.Forms.CheckBox();
             this.smallButtonIcons = new System.Windows.Forms.ImageList(this.components);
             this.invisibility = new System.Windows.Forms.CheckBox();
             this.freezeLevelTimer = new System.Windows.Forms.CheckBox();
             this.superBelchCan = new System.Windows.Forms.CheckBox();
             this.superJump = new System.Windows.Forms.CheckBox();
-            this.speedHack = new System.Windows.Forms.CheckBox();
+            this.spitHack = new System.Windows.Forms.CheckBox();
             this.hacksTrainerGroup = new System.Windows.Forms.GroupBox();
             this.tableLayoutPanelTrainer2 = new System.Windows.Forms.TableLayoutPanel();
             this.debugMenu = new System.Windows.Forms.CheckBox();
@@ -110,10 +112,8 @@
             this.flyMode = new System.Windows.Forms.CheckBox();
             this.debugInfo = new System.Windows.Forms.CheckBox();
             this.screenshot = new System.Windows.Forms.CheckBox();
-            this.gameInfo = new System.Windows.Forms.CheckBox();
             this.graphicsTrainerGroup = new System.Windows.Forms.GroupBox();
             this.tableLayoutPanelTrainer3 = new System.Windows.Forms.TableLayoutPanel();
-            this.debris = new System.Windows.Forms.CheckBox();
             this.drawDistance = new System.Windows.Forms.CheckBox();
             this.textureAlpha = new System.Windows.Forms.CheckBox();
             this.textureFilter = new System.Windows.Forms.CheckBox();
@@ -128,7 +128,6 @@
             this.bulldozerMode = new System.Windows.Forms.CheckBox();
             this.unsinkabilityMode = new System.Windows.Forms.CheckBox();
             this.resetLevel = new System.Windows.Forms.CheckBox();
-            this.aggressiveAI = new System.Windows.Forms.CheckBox();
             this.tabs = new System.Windows.Forms.TabControl();
             this.patcherTab = new System.Windows.Forms.TabPage();
             this.tableLayoutPanelPatcher = new System.Windows.Forms.TableLayoutPanel();
@@ -527,46 +526,26 @@
             // 
             this.tableLayoutPanelTrainer1.ColumnCount = 1;
             this.tableLayoutPanelTrainer1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tableLayoutPanelTrainer1.Controls.Add(this.spitHack, 0, 6);
             this.tableLayoutPanelTrainer1.Controls.Add(this.gameSpeed, 0, 4);
             this.tableLayoutPanelTrainer1.Controls.Add(this.invisibility, 0, 0);
             this.tableLayoutPanelTrainer1.Controls.Add(this.freezeLevelTimer, 0, 3);
             this.tableLayoutPanelTrainer1.Controls.Add(this.superBelchCan, 0, 1);
             this.tableLayoutPanelTrainer1.Controls.Add(this.superJump, 0, 2);
-            this.tableLayoutPanelTrainer1.Controls.Add(this.speedHack, 0, 5);
+            this.tableLayoutPanelTrainer1.Controls.Add(this.spitHack, 0, 5);
             this.tableLayoutPanelTrainer1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tableLayoutPanelTrainer1.Font = new System.Drawing.Font("Comic Sans MS", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.tableLayoutPanelTrainer1.Location = new System.Drawing.Point(3, 31);
             this.tableLayoutPanelTrainer1.Margin = new System.Windows.Forms.Padding(0);
             this.tableLayoutPanelTrainer1.Name = "tableLayoutPanelTrainer1";
-            this.tableLayoutPanelTrainer1.RowCount = 7;
+            this.tableLayoutPanelTrainer1.RowCount = 6;
             this.tableLayoutPanelTrainer1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28531F));
             this.tableLayoutPanelTrainer1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28531F));
             this.tableLayoutPanelTrainer1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28531F));
             this.tableLayoutPanelTrainer1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28531F));
             this.tableLayoutPanelTrainer1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28531F));
             this.tableLayoutPanelTrainer1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28531F));
-            this.tableLayoutPanelTrainer1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28816F));
             this.tableLayoutPanelTrainer1.Size = new System.Drawing.Size(526, 268);
             this.tableLayoutPanelTrainer1.TabIndex = 1;
-            // 
-            // spitHack
-            // 
-            this.spitHack.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.spitHack.Appearance = System.Windows.Forms.Appearance.Button;
-            this.spitHack.AutoEllipsis = true;
-            this.spitHack.Font = new System.Drawing.Font("Comic Sans MS", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.spitHack.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.spitHack.ImageKey = "(none)";
-            this.spitHack.Location = new System.Drawing.Point(63, 228);
-            this.spitHack.Margin = new System.Windows.Forms.Padding(0);
-            this.spitHack.Name = "spitHack";
-            this.spitHack.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.spitHack.Size = new System.Drawing.Size(400, 40);
-            this.spitHack.TabIndex = 61;
-            this.spitHack.Text = "       .         Snowball Hack";
-            this.spitHack.UseVisualStyleBackColor = false;
-            this.spitHack.CheckedChanged += new System.EventHandler(this.spitHack_CheckedChanged);
             // 
             // gameSpeed
             // 
@@ -577,11 +556,11 @@
             this.gameSpeed.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.gameSpeed.ImageKey = "station_clock.png";
             this.gameSpeed.ImageList = this.smallButtonIcons;
-            this.gameSpeed.Location = new System.Drawing.Point(63, 152);
+            this.gameSpeed.Location = new System.Drawing.Point(63, 176);
             this.gameSpeed.Margin = new System.Windows.Forms.Padding(0);
             this.gameSpeed.Name = "gameSpeed";
             this.gameSpeed.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.gameSpeed.Size = new System.Drawing.Size(400, 38);
+            this.gameSpeed.Size = new System.Drawing.Size(400, 44);
             this.gameSpeed.TabIndex = 50;
             this.gameSpeed.Text = "       -/=     Adjust Time Scale";
             this.gameSpeed.UseVisualStyleBackColor = false;
@@ -640,6 +619,7 @@
             this.smallButtonIcons.Images.SetKeyName(47, "icon_right.png");
             this.smallButtonIcons.Images.SetKeyName(48, "camera.png");
             this.smallButtonIcons.Images.SetKeyName(49, "bow.png");
+            this.smallButtonIcons.Images.SetKeyName(50, "snow2.png");
             // 
             // invisibility
             // 
@@ -654,7 +634,7 @@
             this.invisibility.Margin = new System.Windows.Forms.Padding(0);
             this.invisibility.Name = "invisibility";
             this.invisibility.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.invisibility.Size = new System.Drawing.Size(400, 38);
+            this.invisibility.Size = new System.Drawing.Size(400, 44);
             this.invisibility.TabIndex = 10;
             this.invisibility.Text = "       F1      Invisibility Mode";
             this.invisibility.UseVisualStyleBackColor = false;
@@ -669,11 +649,11 @@
             this.freezeLevelTimer.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.freezeLevelTimer.ImageKey = "clock.png";
             this.freezeLevelTimer.ImageList = this.smallButtonIcons;
-            this.freezeLevelTimer.Location = new System.Drawing.Point(63, 114);
+            this.freezeLevelTimer.Location = new System.Drawing.Point(63, 132);
             this.freezeLevelTimer.Margin = new System.Windows.Forms.Padding(0);
             this.freezeLevelTimer.Name = "freezeLevelTimer";
             this.freezeLevelTimer.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.freezeLevelTimer.Size = new System.Drawing.Size(400, 38);
+            this.freezeLevelTimer.Size = new System.Drawing.Size(400, 44);
             this.freezeLevelTimer.TabIndex = 40;
             this.freezeLevelTimer.Text = "       F4      Stop Timers && Boxes";
             this.freezeLevelTimer.UseVisualStyleBackColor = false;
@@ -688,11 +668,11 @@
             this.superBelchCan.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.superBelchCan.ImageKey = "greenbubble.png";
             this.superBelchCan.ImageList = this.smallButtonIcons;
-            this.superBelchCan.Location = new System.Drawing.Point(63, 38);
+            this.superBelchCan.Location = new System.Drawing.Point(63, 44);
             this.superBelchCan.Margin = new System.Windows.Forms.Padding(0);
             this.superBelchCan.Name = "superBelchCan";
             this.superBelchCan.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.superBelchCan.Size = new System.Drawing.Size(400, 38);
+            this.superBelchCan.Size = new System.Drawing.Size(400, 44);
             this.superBelchCan.TabIndex = 20;
             this.superBelchCan.Text = "       F2      Burp Hack Mode";
             this.superBelchCan.UseVisualStyleBackColor = false;
@@ -707,34 +687,34 @@
             this.superJump.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.superJump.ImageKey = "basketball.png";
             this.superJump.ImageList = this.smallButtonIcons;
-            this.superJump.Location = new System.Drawing.Point(63, 76);
+            this.superJump.Location = new System.Drawing.Point(63, 88);
             this.superJump.Margin = new System.Windows.Forms.Padding(0);
             this.superJump.Name = "superJump";
             this.superJump.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.superJump.Size = new System.Drawing.Size(400, 38);
+            this.superJump.Size = new System.Drawing.Size(400, 44);
             this.superJump.TabIndex = 30;
             this.superJump.Text = "       F3      Jump Hack Mode";
             this.superJump.UseVisualStyleBackColor = false;
             this.superJump.CheckedChanged += new System.EventHandler(this.superJump_CheckedChanged);
             // 
-            // speedHack
+            // spitHack
             // 
-            this.speedHack.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.speedHack.Appearance = System.Windows.Forms.Appearance.Button;
-            this.speedHack.AutoEllipsis = true;
-            this.speedHack.Font = new System.Drawing.Font("Comic Sans MS", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.speedHack.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.speedHack.ImageKey = "sneaker (2).png";
-            this.speedHack.ImageList = this.smallButtonIcons;
-            this.speedHack.Location = new System.Drawing.Point(63, 190);
-            this.speedHack.Margin = new System.Windows.Forms.Padding(0);
-            this.speedHack.Name = "speedHack";
-            this.speedHack.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.speedHack.Size = new System.Drawing.Size(400, 38);
-            this.speedHack.TabIndex = 60;
-            this.speedHack.Text = "       BkSp    Spin Hack Mode";
-            this.speedHack.UseVisualStyleBackColor = false;
-            this.speedHack.CheckedChanged += new System.EventHandler(this.speedHack_CheckedChanged);
+            this.spitHack.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.spitHack.Appearance = System.Windows.Forms.Appearance.Button;
+            this.spitHack.AutoEllipsis = true;
+            this.spitHack.Font = new System.Drawing.Font("Comic Sans MS", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.spitHack.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.spitHack.ImageKey = "snow2.png";
+            this.spitHack.ImageList = this.smallButtonIcons;
+            this.spitHack.Location = new System.Drawing.Point(63, 221);
+            this.spitHack.Margin = new System.Windows.Forms.Padding(0);
+            this.spitHack.Name = "spitHack";
+            this.spitHack.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
+            this.spitHack.Size = new System.Drawing.Size(400, 45);
+            this.spitHack.TabIndex = 60;
+            this.spitHack.Text = "       BkSp    Snowball Hack";
+            this.spitHack.UseVisualStyleBackColor = false;
+            this.spitHack.CheckedChanged += new System.EventHandler(this.speedHack_CheckedChanged);
             // 
             // hacksTrainerGroup
             // 
@@ -758,21 +738,19 @@
             this.tableLayoutPanelTrainer2.Controls.Add(this.flyCamera, 0, 1);
             this.tableLayoutPanelTrainer2.Controls.Add(this.flyMode, 0, 3);
             this.tableLayoutPanelTrainer2.Controls.Add(this.debugInfo, 0, 4);
-            this.tableLayoutPanelTrainer2.Controls.Add(this.screenshot, 0, 6);
-            this.tableLayoutPanelTrainer2.Controls.Add(this.gameInfo, 0, 5);
+            this.tableLayoutPanelTrainer2.Controls.Add(this.screenshot, 0, 5);
             this.tableLayoutPanelTrainer2.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tableLayoutPanelTrainer2.Font = new System.Drawing.Font("Comic Sans MS", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.tableLayoutPanelTrainer2.Location = new System.Drawing.Point(3, 31);
             this.tableLayoutPanelTrainer2.Margin = new System.Windows.Forms.Padding(0);
             this.tableLayoutPanelTrainer2.Name = "tableLayoutPanelTrainer2";
-            this.tableLayoutPanelTrainer2.RowCount = 7;
+            this.tableLayoutPanelTrainer2.RowCount = 6;
             this.tableLayoutPanelTrainer2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28769F));
-            this.tableLayoutPanelTrainer2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28817F));
             this.tableLayoutPanelTrainer2.Size = new System.Drawing.Size(526, 268);
             this.tableLayoutPanelTrainer2.TabIndex = 2;
             // 
@@ -789,7 +767,7 @@
             this.debugMenu.Margin = new System.Windows.Forms.Padding(0);
             this.debugMenu.Name = "debugMenu";
             this.debugMenu.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.debugMenu.Size = new System.Drawing.Size(400, 38);
+            this.debugMenu.Size = new System.Drawing.Size(400, 44);
             this.debugMenu.TabIndex = 100;
             this.debugMenu.Text = "       F5       Debug Menu";
             this.debugMenu.UseVisualStyleBackColor = false;
@@ -804,11 +782,11 @@
             this.savePos.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.savePos.ImageKey = "flag.png";
             this.savePos.ImageList = this.smallButtonIcons;
-            this.savePos.Location = new System.Drawing.Point(63, 76);
+            this.savePos.Location = new System.Drawing.Point(63, 88);
             this.savePos.Margin = new System.Windows.Forms.Padding(0);
             this.savePos.Name = "savePos";
             this.savePos.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.savePos.Size = new System.Drawing.Size(400, 38);
+            this.savePos.Size = new System.Drawing.Size(400, 44);
             this.savePos.TabIndex = 120;
             this.savePos.Text = "       Num⅓   Save/Load Position";
             this.savePos.UseVisualStyleBackColor = false;
@@ -823,11 +801,11 @@
             this.flyCamera.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.flyCamera.ImageKey = "whackbit.png";
             this.flyCamera.ImageList = this.smallButtonIcons;
-            this.flyCamera.Location = new System.Drawing.Point(63, 38);
+            this.flyCamera.Location = new System.Drawing.Point(63, 44);
             this.flyCamera.Margin = new System.Windows.Forms.Padding(0);
             this.flyCamera.Name = "flyCamera";
             this.flyCamera.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.flyCamera.Size = new System.Drawing.Size(400, 38);
+            this.flyCamera.Size = new System.Drawing.Size(400, 44);
             this.flyCamera.TabIndex = 110;
             this.flyCamera.Text = "       Num0    Photo Mode";
             this.flyCamera.UseVisualStyleBackColor = false;
@@ -842,11 +820,11 @@
             this.flyMode.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.flyMode.ImageKey = "cloud.png";
             this.flyMode.ImageList = this.smallButtonIcons;
-            this.flyMode.Location = new System.Drawing.Point(63, 114);
+            this.flyMode.Location = new System.Drawing.Point(63, 132);
             this.flyMode.Margin = new System.Windows.Forms.Padding(0);
             this.flyMode.Name = "flyMode";
             this.flyMode.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.flyMode.Size = new System.Drawing.Size(400, 38);
+            this.flyMode.Size = new System.Drawing.Size(400, 44);
             this.flyMode.TabIndex = 130;
             this.flyMode.Text = "       Num5    Fly Mode (Num⅑ ↑↓)";
             this.flyMode.UseVisualStyleBackColor = false;
@@ -861,11 +839,11 @@
             this.debugInfo.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.debugInfo.ImageKey = "subunkradar.png";
             this.debugInfo.ImageList = this.smallButtonIcons;
-            this.debugInfo.Location = new System.Drawing.Point(63, 152);
+            this.debugInfo.Location = new System.Drawing.Point(63, 176);
             this.debugInfo.Margin = new System.Windows.Forms.Padding(0);
             this.debugInfo.Name = "debugInfo";
             this.debugInfo.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.debugInfo.Size = new System.Drawing.Size(400, 38);
+            this.debugInfo.Size = new System.Drawing.Size(400, 44);
             this.debugInfo.TabIndex = 140;
             this.debugInfo.Text = "       NumDec Debug Info";
             this.debugInfo.UseVisualStyleBackColor = false;
@@ -880,32 +858,15 @@
             this.screenshot.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.screenshot.ImageKey = "camera.png";
             this.screenshot.ImageList = this.smallButtonIcons;
-            this.screenshot.Location = new System.Drawing.Point(63, 228);
+            this.screenshot.Location = new System.Drawing.Point(63, 221);
             this.screenshot.Margin = new System.Windows.Forms.Padding(0);
             this.screenshot.Name = "screenshot";
             this.screenshot.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.screenshot.Size = new System.Drawing.Size(400, 40);
+            this.screenshot.Size = new System.Drawing.Size(400, 45);
             this.screenshot.TabIndex = 150;
             this.screenshot.Text = "       PrtSc    Take Screenshot";
             this.screenshot.UseVisualStyleBackColor = false;
             this.screenshot.CheckedChanged += new System.EventHandler(this.screenshot_CheckedChanged);
-            // 
-            // gameInfo
-            // 
-            this.gameInfo.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.gameInfo.Appearance = System.Windows.Forms.Appearance.Button;
-            this.gameInfo.AutoEllipsis = true;
-            this.gameInfo.Font = new System.Drawing.Font("Comic Sans MS", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.gameInfo.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.gameInfo.ImageKey = "(none)";
-            this.gameInfo.Location = new System.Drawing.Point(63, 190);
-            this.gameInfo.Margin = new System.Windows.Forms.Padding(0);
-            this.gameInfo.Name = "gameInfo";
-            this.gameInfo.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.gameInfo.Size = new System.Drawing.Size(400, 38);
-            this.gameInfo.TabIndex = 61;
-            this.gameInfo.Text = "       ?         Game Info";
-            this.gameInfo.UseVisualStyleBackColor = false;
             // 
             // graphicsTrainerGroup
             // 
@@ -924,7 +885,6 @@
             // 
             this.tableLayoutPanelTrainer3.ColumnCount = 1;
             this.tableLayoutPanelTrainer3.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tableLayoutPanelTrainer3.Controls.Add(this.debris, 0, 6);
             this.tableLayoutPanelTrainer3.Controls.Add(this.drawDistance, 0, 0);
             this.tableLayoutPanelTrainer3.Controls.Add(this.textureAlpha, 0, 2);
             this.tableLayoutPanelTrainer3.Controls.Add(this.textureFilter, 0, 1);
@@ -936,33 +896,15 @@
             this.tableLayoutPanelTrainer3.Location = new System.Drawing.Point(3, 31);
             this.tableLayoutPanelTrainer3.Margin = new System.Windows.Forms.Padding(0);
             this.tableLayoutPanelTrainer3.Name = "tableLayoutPanelTrainer3";
-            this.tableLayoutPanelTrainer3.RowCount = 7;
+            this.tableLayoutPanelTrainer3.RowCount = 6;
             this.tableLayoutPanelTrainer3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28769F));
-            this.tableLayoutPanelTrainer3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28817F));
             this.tableLayoutPanelTrainer3.Size = new System.Drawing.Size(526, 268);
             this.tableLayoutPanelTrainer3.TabIndex = 2;
-            // 
-            // debris
-            // 
-            this.debris.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.debris.Appearance = System.Windows.Forms.Appearance.Button;
-            this.debris.AutoEllipsis = true;
-            this.debris.Font = new System.Drawing.Font("Comic Sans MS", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.debris.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.debris.ImageKey = "(none)";
-            this.debris.Location = new System.Drawing.Point(63, 228);
-            this.debris.Margin = new System.Windows.Forms.Padding(0);
-            this.debris.Name = "debris";
-            this.debris.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.debris.Size = new System.Drawing.Size(400, 40);
-            this.debris.TabIndex = 61;
-            this.debris.Text = "       `        3D Debris";
-            this.debris.UseVisualStyleBackColor = false;
             // 
             // drawDistance
             // 
@@ -977,7 +919,7 @@
             this.drawDistance.Margin = new System.Windows.Forms.Padding(0);
             this.drawDistance.Name = "drawDistance";
             this.drawDistance.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.drawDistance.Size = new System.Drawing.Size(400, 38);
+            this.drawDistance.Size = new System.Drawing.Size(400, 44);
             this.drawDistance.TabIndex = 200;
             this.drawDistance.Text = "       F6       Wall Hack";
             this.drawDistance.UseVisualStyleBackColor = false;
@@ -992,11 +934,11 @@
             this.textureAlpha.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.textureAlpha.ImageKey = "ectoplasm.png";
             this.textureAlpha.ImageList = this.smallButtonIcons;
-            this.textureAlpha.Location = new System.Drawing.Point(63, 76);
+            this.textureAlpha.Location = new System.Drawing.Point(63, 88);
             this.textureAlpha.Margin = new System.Windows.Forms.Padding(0);
             this.textureAlpha.Name = "textureAlpha";
             this.textureAlpha.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.textureAlpha.Size = new System.Drawing.Size(400, 38);
+            this.textureAlpha.Size = new System.Drawing.Size(400, 44);
             this.textureAlpha.TabIndex = 220;
             this.textureAlpha.Text = "       F8       Show Wall Collisions";
             this.textureAlpha.UseVisualStyleBackColor = false;
@@ -1011,11 +953,11 @@
             this.textureFilter.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.textureFilter.ImageKey = "rubixcube.png";
             this.textureFilter.ImageList = this.smallButtonIcons;
-            this.textureFilter.Location = new System.Drawing.Point(63, 38);
+            this.textureFilter.Location = new System.Drawing.Point(63, 44);
             this.textureFilter.Margin = new System.Windows.Forms.Padding(0);
             this.textureFilter.Name = "textureFilter";
             this.textureFilter.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.textureFilter.Size = new System.Drawing.Size(400, 38);
+            this.textureFilter.Size = new System.Drawing.Size(400, 44);
             this.textureFilter.TabIndex = 210;
             this.textureFilter.Text = "       F7       Texture Filtering";
             this.textureFilter.UseVisualStyleBackColor = false;
@@ -1030,11 +972,11 @@
             this.fpsCap.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.fpsCap.ImageKey = "dial.png";
             this.fpsCap.ImageList = this.smallButtonIcons;
-            this.fpsCap.Location = new System.Drawing.Point(63, 114);
+            this.fpsCap.Location = new System.Drawing.Point(63, 132);
             this.fpsCap.Margin = new System.Windows.Forms.Padding(0);
             this.fpsCap.Name = "fpsCap";
             this.fpsCap.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.fpsCap.Size = new System.Drawing.Size(400, 38);
+            this.fpsCap.Size = new System.Drawing.Size(400, 44);
             this.fpsCap.TabIndex = 230;
             this.fpsCap.Text = "       F9       FPS Cap (*/ - ↑↓)";
             this.fpsCap.UseVisualStyleBackColor = false;
@@ -1049,11 +991,11 @@
             this.smoothLighting.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.smoothLighting.ImageKey = "diamond.png";
             this.smoothLighting.ImageList = this.smallButtonIcons;
-            this.smoothLighting.Location = new System.Drawing.Point(63, 152);
+            this.smoothLighting.Location = new System.Drawing.Point(63, 176);
             this.smoothLighting.Margin = new System.Windows.Forms.Padding(0);
             this.smoothLighting.Name = "smoothLighting";
             this.smoothLighting.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.smoothLighting.Size = new System.Drawing.Size(400, 38);
+            this.smoothLighting.Size = new System.Drawing.Size(400, 44);
             this.smoothLighting.TabIndex = 240;
             this.smoothLighting.Text = "       F10     Airbrush Shading";
             this.smoothLighting.UseVisualStyleBackColor = false;
@@ -1068,11 +1010,11 @@
             this.fov.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.fov.ImageKey = "swatshades.png";
             this.fov.ImageList = this.smallButtonIcons;
-            this.fov.Location = new System.Drawing.Point(63, 190);
+            this.fov.Location = new System.Drawing.Point(63, 221);
             this.fov.Margin = new System.Windows.Forms.Padding(0);
             this.fov.Name = "fov";
             this.fov.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.fov.Size = new System.Drawing.Size(400, 38);
+            this.fov.Size = new System.Drawing.Size(400, 45);
             this.fov.TabIndex = 250;
             this.fov.Text = "       Num±   Field of View (↑↓)";
             this.fov.UseVisualStyleBackColor = false;
@@ -1099,21 +1041,19 @@
             this.tableLayoutPanelTrainer4.Controls.Add(this.undestructibleWorld, 0, 2);
             this.tableLayoutPanelTrainer4.Controls.Add(this.bulldozerMode, 0, 3);
             this.tableLayoutPanelTrainer4.Controls.Add(this.unsinkabilityMode, 0, 4);
-            this.tableLayoutPanelTrainer4.Controls.Add(this.resetLevel, 0, 6);
-            this.tableLayoutPanelTrainer4.Controls.Add(this.aggressiveAI, 0, 5);
+            this.tableLayoutPanelTrainer4.Controls.Add(this.resetLevel, 0, 5);
             this.tableLayoutPanelTrainer4.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tableLayoutPanelTrainer4.Font = new System.Drawing.Font("Comic Sans MS", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.tableLayoutPanelTrainer4.Location = new System.Drawing.Point(3, 31);
             this.tableLayoutPanelTrainer4.Margin = new System.Windows.Forms.Padding(0);
             this.tableLayoutPanelTrainer4.Name = "tableLayoutPanelTrainer4";
-            this.tableLayoutPanelTrainer4.RowCount = 7;
+            this.tableLayoutPanelTrainer4.RowCount = 6;
             this.tableLayoutPanelTrainer4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28769F));
-            this.tableLayoutPanelTrainer4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28817F));
             this.tableLayoutPanelTrainer4.Size = new System.Drawing.Size(526, 268);
             this.tableLayoutPanelTrainer4.TabIndex = 2;
             // 
@@ -1126,11 +1066,11 @@
             this.ballMode.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.ballMode.ImageKey = "indyhat.png";
             this.ballMode.ImageList = this.smallButtonIcons;
-            this.ballMode.Location = new System.Drawing.Point(63, 38);
+            this.ballMode.Location = new System.Drawing.Point(63, 44);
             this.ballMode.Margin = new System.Windows.Forms.Padding(0);
             this.ballMode.Name = "ballMode";
             this.ballMode.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.ballMode.Size = new System.Drawing.Size(400, 38);
+            this.ballMode.Size = new System.Drawing.Size(400, 44);
             this.ballMode.TabIndex = 310;
             this.ballMode.Text = "       F12     Player (PgUp/Dn ↑↓)";
             this.ballMode.UseVisualStyleBackColor = false;
@@ -1149,7 +1089,7 @@
             this.coopMode.Margin = new System.Windows.Forms.Padding(0);
             this.coopMode.Name = "coopMode";
             this.coopMode.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.coopMode.Size = new System.Drawing.Size(400, 38);
+            this.coopMode.Size = new System.Drawing.Size(400, 44);
             this.coopMode.TabIndex = 300;
             this.coopMode.Text = "       F11     Cooperative Mode";
             this.coopMode.UseVisualStyleBackColor = false;
@@ -1164,11 +1104,11 @@
             this.undestructibleWorld.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.undestructibleWorld.ImageKey = "goldnugget.png";
             this.undestructibleWorld.ImageList = this.smallButtonIcons;
-            this.undestructibleWorld.Location = new System.Drawing.Point(63, 76);
+            this.undestructibleWorld.Location = new System.Drawing.Point(63, 88);
             this.undestructibleWorld.Margin = new System.Windows.Forms.Padding(0);
             this.undestructibleWorld.Name = "undestructibleWorld";
             this.undestructibleWorld.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.undestructibleWorld.Size = new System.Drawing.Size(400, 38);
+            this.undestructibleWorld.Size = new System.Drawing.Size(400, 44);
             this.undestructibleWorld.TabIndex = 320;
             this.undestructibleWorld.Text = "       Home   Indestructible Mode";
             this.undestructibleWorld.UseVisualStyleBackColor = false;
@@ -1183,11 +1123,11 @@
             this.bulldozerMode.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.bulldozerMode.ImageKey = "geniebottle.png";
             this.bulldozerMode.ImageList = this.smallButtonIcons;
-            this.bulldozerMode.Location = new System.Drawing.Point(63, 114);
+            this.bulldozerMode.Location = new System.Drawing.Point(63, 132);
             this.bulldozerMode.Margin = new System.Windows.Forms.Padding(0);
             this.bulldozerMode.Name = "bulldozerMode";
             this.bulldozerMode.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.bulldozerMode.Size = new System.Drawing.Size(400, 38);
+            this.bulldozerMode.Size = new System.Drawing.Size(400, 44);
             this.bulldozerMode.TabIndex = 330;
             this.bulldozerMode.Text = "       End     Bulldozer Mode";
             this.bulldozerMode.UseVisualStyleBackColor = false;
@@ -1202,11 +1142,11 @@
             this.unsinkabilityMode.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.unsinkabilityMode.ImageKey = "tazwaterdrop.png";
             this.unsinkabilityMode.ImageList = this.smallButtonIcons;
-            this.unsinkabilityMode.Location = new System.Drawing.Point(63, 152);
+            this.unsinkabilityMode.Location = new System.Drawing.Point(63, 176);
             this.unsinkabilityMode.Margin = new System.Windows.Forms.Padding(0);
             this.unsinkabilityMode.Name = "unsinkabilityMode";
             this.unsinkabilityMode.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.unsinkabilityMode.Size = new System.Drawing.Size(400, 38);
+            this.unsinkabilityMode.Size = new System.Drawing.Size(400, 44);
             this.unsinkabilityMode.TabIndex = 340;
             this.unsinkabilityMode.Text = "       Ins      Unsinkability Mode";
             this.unsinkabilityMode.UseVisualStyleBackColor = false;
@@ -1221,32 +1161,15 @@
             this.resetLevel.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.resetLevel.ImageKey = "tntstick01.png";
             this.resetLevel.ImageList = this.smallButtonIcons;
-            this.resetLevel.Location = new System.Drawing.Point(63, 228);
+            this.resetLevel.Location = new System.Drawing.Point(63, 221);
             this.resetLevel.Margin = new System.Windows.Forms.Padding(0);
             this.resetLevel.Name = "resetLevel";
             this.resetLevel.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.resetLevel.Size = new System.Drawing.Size(400, 40);
+            this.resetLevel.Size = new System.Drawing.Size(400, 45);
             this.resetLevel.TabIndex = 350;
             this.resetLevel.Text = "       Del      Reset Current Level";
             this.resetLevel.UseVisualStyleBackColor = false;
             this.resetLevel.CheckedChanged += new System.EventHandler(this.resetLevel_CheckedChanged);
-            // 
-            // aggressiveAI
-            // 
-            this.aggressiveAI.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.aggressiveAI.Appearance = System.Windows.Forms.Appearance.Button;
-            this.aggressiveAI.AutoEllipsis = true;
-            this.aggressiveAI.Font = new System.Drawing.Font("Comic Sans MS", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.aggressiveAI.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.aggressiveAI.ImageKey = "(none)";
-            this.aggressiveAI.Location = new System.Drawing.Point(63, 190);
-            this.aggressiveAI.Margin = new System.Windows.Forms.Padding(0);
-            this.aggressiveAI.Name = "aggressiveAI";
-            this.aggressiveAI.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.aggressiveAI.Size = new System.Drawing.Size(400, 38);
-            this.aggressiveAI.TabIndex = 61;
-            this.aggressiveAI.Text = "       ,         Aggressive AI";
-            this.aggressiveAI.UseVisualStyleBackColor = false;
             // 
             // tabs
             // 
@@ -3300,125 +3223,68 @@
             this.listViewActors.Dock = System.Windows.Forms.DockStyle.Fill;
             this.listViewActors.Font = new System.Drawing.Font("Comic Sans MS", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.listViewActors.GridLines = true;
-            listViewGroup3.Header = "ACME Costumes";
-            listViewGroup3.Name = "ListViewAcme";
-            listViewGroup4.Header = "Characters";
-            listViewGroup4.Name = "ListViewChar";
-            this.listViewActors.Groups.AddRange(new System.Windows.Forms.ListViewGroup[] {
-            listViewGroup3,
-            listViewGroup4});
             this.listViewActors.HideSelection = false;
-            listViewItem56.Group = listViewGroup3;
-            listViewItem57.Group = listViewGroup3;
-            listViewItem58.Group = listViewGroup3;
-            listViewItem59.Group = listViewGroup3;
-            listViewItem60.Group = listViewGroup3;
-            listViewItem61.Group = listViewGroup3;
-            listViewItem62.Group = listViewGroup3;
-            listViewItem63.Group = listViewGroup3;
-            listViewItem64.Group = listViewGroup3;
-            listViewItem65.Group = listViewGroup3;
-            listViewItem66.Group = listViewGroup3;
-            listViewItem67.Group = listViewGroup3;
-            listViewItem68.Group = listViewGroup3;
-            listViewItem69.Group = listViewGroup3;
-            listViewItem70.Group = listViewGroup3;
-            listViewItem71.Group = listViewGroup3;
-            listViewItem72.Group = listViewGroup3;
-            listViewItem73.Group = listViewGroup3;
-            listViewItem74.Group = listViewGroup3;
-            listViewItem75.Group = listViewGroup4;
-            listViewItem76.Group = listViewGroup4;
-            listViewItem77.Group = listViewGroup4;
-            listViewItem78.Group = listViewGroup4;
-            listViewItem79.Group = listViewGroup4;
-            listViewItem80.Group = listViewGroup4;
-            listViewItem81.Group = listViewGroup4;
-            listViewItem82.Group = listViewGroup4;
-            listViewItem83.Group = listViewGroup4;
-            listViewItem84.Group = listViewGroup4;
-            listViewItem85.Group = listViewGroup4;
-            listViewItem86.Group = listViewGroup4;
-            listViewItem87.Group = listViewGroup4;
-            listViewItem88.Group = listViewGroup4;
-            listViewItem89.Group = listViewGroup4;
-            listViewItem90.Group = listViewGroup4;
-            listViewItem91.Group = listViewGroup4;
-            listViewItem92.Group = listViewGroup4;
-            listViewItem93.Group = listViewGroup4;
-            listViewItem94.Group = listViewGroup4;
-            listViewItem95.Group = listViewGroup4;
-            listViewItem96.Group = listViewGroup4;
-            listViewItem97.Group = listViewGroup4;
-            listViewItem98.Group = listViewGroup4;
-            listViewItem99.Group = listViewGroup4;
-            listViewItem100.Group = listViewGroup4;
-            listViewItem101.Group = listViewGroup4;
-            listViewItem102.Group = listViewGroup4;
-            listViewItem103.Group = listViewGroup4;
-            listViewItem104.Group = listViewGroup4;
-            listViewItem105.Group = listViewGroup4;
-            listViewItem106.Group = listViewGroup4;
-            listViewItem107.Group = listViewGroup4;
-            listViewItem108.Group = listViewGroup4;
-            listViewItem109.Group = listViewGroup4;
-            listViewItem110.Group = listViewGroup4;
             this.listViewActors.Items.AddRange(new System.Windows.Forms.ListViewItem[] {
+            listViewItem1,
+            listViewItem2,
+            listViewItem3,
+            listViewItem4,
+            listViewItem5,
+            listViewItem6,
+            listViewItem7,
+            listViewItem8,
+            listViewItem9,
+            listViewItem10,
+            listViewItem11,
+            listViewItem12,
+            listViewItem13,
+            listViewItem14,
+            listViewItem15,
+            listViewItem16,
+            listViewItem17,
+            listViewItem18,
+            listViewItem19,
+            listViewItem20,
+            listViewItem21,
+            listViewItem22,
+            listViewItem23,
+            listViewItem24,
+            listViewItem25,
+            listViewItem26,
+            listViewItem27,
+            listViewItem28,
+            listViewItem29,
+            listViewItem30,
+            listViewItem31,
+            listViewItem32,
+            listViewItem33,
+            listViewItem34,
+            listViewItem35,
+            listViewItem36,
+            listViewItem37,
+            listViewItem38,
+            listViewItem39,
+            listViewItem40,
+            listViewItem41,
+            listViewItem42,
+            listViewItem43,
+            listViewItem44,
+            listViewItem45,
+            listViewItem46,
+            listViewItem47,
+            listViewItem48,
+            listViewItem49,
+            listViewItem50,
+            listViewItem51,
+            listViewItem52,
+            listViewItem53,
+            listViewItem54,
+            listViewItem55,
             listViewItem56,
             listViewItem57,
             listViewItem58,
             listViewItem59,
-            listViewItem60,
-            listViewItem61,
-            listViewItem62,
-            listViewItem63,
-            listViewItem64,
-            listViewItem65,
-            listViewItem66,
-            listViewItem67,
-            listViewItem68,
-            listViewItem69,
-            listViewItem70,
-            listViewItem71,
-            listViewItem72,
-            listViewItem73,
-            listViewItem74,
-            listViewItem75,
-            listViewItem76,
-            listViewItem77,
-            listViewItem78,
-            listViewItem79,
-            listViewItem80,
-            listViewItem81,
-            listViewItem82,
-            listViewItem83,
-            listViewItem84,
-            listViewItem85,
-            listViewItem86,
-            listViewItem87,
-            listViewItem88,
-            listViewItem89,
-            listViewItem90,
-            listViewItem91,
-            listViewItem92,
-            listViewItem93,
-            listViewItem94,
-            listViewItem95,
-            listViewItem96,
-            listViewItem97,
-            listViewItem98,
-            listViewItem99,
-            listViewItem100,
-            listViewItem101,
-            listViewItem102,
-            listViewItem103,
-            listViewItem104,
-            listViewItem105,
-            listViewItem106,
-            listViewItem107,
-            listViewItem108,
-            listViewItem109,
-            listViewItem110});
+            listViewItem60});
             this.listViewActors.LargeImageList = this.actorIcons;
             this.listViewActors.Location = new System.Drawing.Point(3, 3);
             this.listViewActors.MultiSelect = false;
@@ -3447,19 +3313,19 @@
             this.actorIcons.Images.SetKeyName(11, "Bot Miner.png");
             this.actorIcons.Images.SetKeyName(12, "Bot Security.png");
             this.actorIcons.Images.SetKeyName(13, "Builder.png");
-            this.actorIcons.Images.SetKeyName(14, "Catcher.png");
-            this.actorIcons.Images.SetKeyName(15, "Construction Worker.png");
-            this.actorIcons.Images.SetKeyName(16, "Daffy Duck.png");
-            this.actorIcons.Images.SetKeyName(17, "Dog Monster.png");
-            this.actorIcons.Images.SetKeyName(18, "Dog Security.png");
-            this.actorIcons.Images.SetKeyName(19, "Elephant.png");
-            this.actorIcons.Images.SetKeyName(20, "Elmer Fudd.png");
-            this.actorIcons.Images.SetKeyName(21, "Explorer.png");
-            this.actorIcons.Images.SetKeyName(22, "Glover Ball.png");
-            this.actorIcons.Images.SetKeyName(23, "Gossamer.png");
-            this.actorIcons.Images.SetKeyName(24, "Guard Green.png");
-            this.actorIcons.Images.SetKeyName(25, "Guard Red.png");
-            this.actorIcons.Images.SetKeyName(26, "Indy.png");
+            this.actorIcons.Images.SetKeyName(14, "Construction Worker.png");
+            this.actorIcons.Images.SetKeyName(15, "Daffy Duck.png");
+            this.actorIcons.Images.SetKeyName(16, "Dog Monster.png");
+            this.actorIcons.Images.SetKeyName(17, "Dog Security.png");
+            this.actorIcons.Images.SetKeyName(18, "Elephant.png");
+            this.actorIcons.Images.SetKeyName(19, "Elmer Fudd.png");
+            this.actorIcons.Images.SetKeyName(20, "Explorer.png");
+            this.actorIcons.Images.SetKeyName(21, "Glover Ball.png");
+            this.actorIcons.Images.SetKeyName(22, "Gossamer.png");
+            this.actorIcons.Images.SetKeyName(23, "Guard Green.png");
+            this.actorIcons.Images.SetKeyName(24, "Guard Red.png");
+            this.actorIcons.Images.SetKeyName(25, "Indy.png");
+            this.actorIcons.Images.SetKeyName(26, "Keeper.png");
             this.actorIcons.Images.SetKeyName(27, "Miner.png");
             this.actorIcons.Images.SetKeyName(28, "Monkey.png");
             this.actorIcons.Images.SetKeyName(29, "Mouse.png");
@@ -3488,6 +3354,11 @@
             this.actorIcons.Images.SetKeyName(52, "Xmas.png");
             this.actorIcons.Images.SetKeyName(53, "Yosemite Sam Tycoon.png");
             this.actorIcons.Images.SetKeyName(54, "Yosemite Sam.png");
+            this.actorIcons.Images.SetKeyName(55, "Anvil Gang.png");
+            this.actorIcons.Images.SetKeyName(56, "Ape.png");
+            this.actorIcons.Images.SetKeyName(57, "Catcher.png");
+            this.actorIcons.Images.SetKeyName(58, "Task Force.png");
+            this.actorIcons.Images.SetKeyName(59, "Tribal Guy.png");
             // 
             // tableLayoutPanel11Advanced
             // 
@@ -5101,7 +4972,7 @@
         private System.Windows.Forms.CheckBox fov;
         private System.Windows.Forms.NumericUpDown numericFoV;
         private System.Windows.Forms.CheckBox screenshot;
-        private System.Windows.Forms.CheckBox speedHack;
+        private System.Windows.Forms.CheckBox spitHack;
         private System.Windows.Forms.CheckBox unsinkabilityMode;
         private System.Windows.Forms.TableLayoutPanel tableLayoutPanelSettings22;
         private System.Windows.Forms.TableLayoutPanel tableLayoutPanelSettings21;
@@ -5180,10 +5051,6 @@
         private System.Windows.Forms.CheckBox quickStart;
         private System.Windows.Forms.CheckBox playpenFix;
         private System.Windows.Forms.CheckBox chiliFix;
-        private System.Windows.Forms.CheckBox spitHack;
-        private System.Windows.Forms.CheckBox gameInfo;
-        private System.Windows.Forms.CheckBox debris;
-        private System.Windows.Forms.CheckBox aggressiveAI;
         private System.Windows.Forms.TabPage challTab;
         private System.Windows.Forms.TableLayoutPanel tableLayoutPanelPatcher10;
         private System.Windows.Forms.GroupBox audioGroup;
