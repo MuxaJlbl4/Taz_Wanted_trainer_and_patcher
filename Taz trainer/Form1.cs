@@ -867,7 +867,7 @@ namespace Taz_trainer
                 checkAndWrite((IntPtr)0x004D2650, ret, ret.Length, new IntPtr());
                 checkAndWrite((IntPtr)0x004D2690, ret, ret.Length, new IntPtr());
 
-                message("Wall Hack: On");
+                message("Wall hack: ON");
             }
             else
             {
@@ -877,7 +877,7 @@ namespace Taz_trainer
                 checkAndWrite((IntPtr)0x004D2650, bytes, bytes.Length, new IntPtr());
                 checkAndWrite((IntPtr)0x004D2690, bytes2, bytes2.Length, new IntPtr());
 
-                message("Wall Hack: Off");
+                message("Wall hack: OFF");
             }
         }
 
@@ -893,7 +893,7 @@ namespace Taz_trainer
                 byte[] inj = { 0xE9, 0x36, 0x45, 0x19, 0x00, 0x90, 0x90 };
                 checkAndWrite((IntPtr)0x00462245, inj, inj.Length, new IntPtr());
 
-                message("Jump Hack: On (Hold Jump Button)");
+                message("Jump hack: ON (hold jump button)");
             }
             else
             {
@@ -901,7 +901,7 @@ namespace Taz_trainer
                 byte[] inj = { 0xD9, 0x44, 0x24, 0x58, 0xD8, 0x63, 0x08 };
                 checkAndWrite((IntPtr)0x00462245, inj, inj.Length, new IntPtr());
 
-                message("Jump Hack: Off");
+                message("Jump hack: OFF");
             }
         }
 
@@ -928,7 +928,7 @@ namespace Taz_trainer
             checkAndWrite((IntPtr)0x006F4A3C, BitConverter.GetBytes(values[index]), BitConverter.GetBytes(values[index]).Length, new IntPtr());
             string num = values[index].ToString();
             if (index == 0) num = "0,000001";
-            message("Game Speed: x" + num);
+            message("Game speed: x" + num);
         }
 
 
@@ -939,14 +939,14 @@ namespace Taz_trainer
                 byte[] bytes = { 0x90, 0x90, 0x90, 0x90, 0x90, 0x90 };
                 checkAndWrite((IntPtr)0x00482FE2, bytes, bytes.Length, new IntPtr());
 
-                message("Burp Hack Mode: On");
+                message("Burp hack mode: ON");
             }
             else
             {
                 byte[] bytes = { 0x0F, 0x85, 0x95, 0x00, 0x00, 0x00 };
                 checkAndWrite((IntPtr)0x00482FE2, bytes, bytes.Length, new IntPtr());
 
-                message("Burp Hack Mode: Off");
+                message("Burp hack mode: OFF");
             }
         }
 
@@ -969,7 +969,7 @@ namespace Taz_trainer
                 byte[] code = { 0x68, 0x00, 0x96, 0x68, 0x00, 0x8B, 0x05, 0xC0, 0x8B, 0x6C, 0x00, 0x50, 0xE8, 0x9F, 0xEE, 0xE7, 0xFF, 0x83, 0xC4, 0x08, 0x8B, 0x88, 0xCC, 0x01, 0x00, 0x00, 0xC7, 0x81, 0x70, 0x01, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0xC7, 0x81, 0x48, 0x01, 0x00, 0x00, 0x02, 0x00, 0x00, 0x00, 0x8B, 0x05, 0x54, 0x4A, 0x6F, 0x00, 0x83, 0xF8, 0x02, 0x0F, 0x85, 0x2E, 0x00, 0x00, 0x00, 0x68, 0x00, 0x96, 0x68, 0x00, 0x8B, 0x05, 0xC4, 0x8B, 0x6C, 0x00, 0x50, 0xE8, 0x62, 0xEE, 0xE7, 0xFF, 0x83, 0xC4, 0x08, 0x8B, 0x88, 0xCC, 0x01, 0x00, 0x00, 0xC7, 0x81, 0x70, 0x01, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0xC7, 0x81, 0x48, 0x01, 0x00, 0x00, 0x02, 0x00, 0x00, 0x00, 0xC3 };
                 checkAndWrite((IntPtr)0x005F6900, code, code.Length, new IntPtr());
 
-                message("Invisibility Mode: On");
+                message("Invisibility mode: ON");
             }
             else
             {
@@ -985,7 +985,7 @@ namespace Taz_trainer
                 byte[] code = { 0x6A, 0x00, 0x6A, 0x00, 0x8B, 0x05, 0xC0, 0x8B, 0x6C, 0x00, 0x50, 0xE8, 0x00, 0xED, 0xE7, 0xFF, 0x83, 0xC4, 0x0C, 0x8B, 0x88, 0xCC, 0x01, 0x00, 0x00, 0xC7, 0x81, 0x70, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0xC7, 0x81, 0x48, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x8B, 0x05, 0x54, 0x4A, 0x6F, 0x00, 0x83, 0xF8, 0x02, 0x0F, 0x85, 0x2D, 0x00, 0x00, 0x00, 0x6A, 0x00, 0x6A, 0x00, 0x8B, 0x05, 0xC4, 0x8B, 0x6C, 0x00, 0x50, 0xE8, 0xC4, 0xEC, 0xE7, 0xFF, 0x83, 0xC4, 0x0C, 0x8B, 0x88, 0xCC, 0x01, 0x00, 0x00, 0xC7, 0x81, 0x70, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0xC7, 0x81, 0x48, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0xC3 };
                 checkAndWrite((IntPtr)0x005F6900, code, code.Length, new IntPtr());
 
-                message("Invisibility Mode: Off");
+                message("Invisibility mode: OFF");
             }
 
             byte[] injectionFlag = { 0x01 };
@@ -1027,7 +1027,7 @@ namespace Taz_trainer
                 //byte[] flymode = { 0xEB,0x4C };
                 //checkAndWrite((IntPtr)0x00480D6B, flymode, flymode.Length, new IntPtr());
 
-                message("Fly Mode: On (Step = " + flyStep.ToString() + ")");
+                message("Fly mode: ON (step = " + flyStep.ToString() + ")");
             }
             else
             {
@@ -1048,7 +1048,7 @@ namespace Taz_trainer
                 //byte[] flymode = { 0xA0, 0x71 };
                 //checkAndWrite((IntPtr)0x00480D6B, flymode, flymode.Length, new IntPtr());
 
-                message("Fly Mode: Off");
+                message("Fly mode: OFF");
             }
         }
 
@@ -1250,7 +1250,7 @@ namespace Taz_trainer
             savedCoordY.Text = Ycoord.ToString();
             savedCoordZ.Text = Zcoord.ToString();
 
-            message("Taz Position Saved");
+            message("Taz position saved");
         }
 
         private void loadPos_CheckedChanged(object sender, EventArgs e)
@@ -1272,7 +1272,7 @@ namespace Taz_trainer
             bytes = BitConverter.GetBytes(Zcoord);
             checkAndWrite((IntPtr)adress, bytes, size, mem);
 
-            message("Taz Position Loaded");
+            message("Taz position loaded");
         }
 
         private void flyCamera_CheckedChanged(object sender, EventArgs e)
@@ -1299,7 +1299,7 @@ namespace Taz_trainer
                 checkAndWrite((IntPtr)0x004E14FB, camSpdOffset, camSpdOffset.Length, new IntPtr());
                 checkAndWrite((IntPtr)0x004E1505, camSpdOffset, camSpdOffset.Length, new IntPtr());
 
-                message("Photo Mode: On (Velocity = " + camSpd.ToString() + ")" );
+                message("Photo mode: ON (velocity = " + camSpd.ToString() + ")" );
             }
             else
             {
@@ -1320,7 +1320,7 @@ namespace Taz_trainer
                 checkAndWrite((IntPtr)0x004E14FB, camSpdOffset, camSpdOffset.Length, new IntPtr());
                 checkAndWrite((IntPtr)0x004E1505, camSpdOffset, camSpdOffset.Length, new IntPtr());
 
-                message("Photo Mode: Off");
+                message("Photo mode: OFF");
             }
 
         }
@@ -1368,7 +1368,7 @@ namespace Taz_trainer
                 checkAndWrite((IntPtr)0x0044AE2B, bytes5, bytes5.Length, new IntPtr());
 
 
-                message("Freeze Timers & Sam Boxes: On");
+                message("Freeze timers and boxes: ON");
             }
             else
             {
@@ -1392,7 +1392,7 @@ namespace Taz_trainer
                 byte[] bytes5 = { 0xE8, 0x50, 0xEC, 0xFF, 0xFF };
                 checkAndWrite((IntPtr)0x0044AE2B, bytes5, bytes5.Length, new IntPtr());
 
-                message("Freeze Timers & Sam Boxes: Off");
+                message("Freeze timers and boxes: OFF");
             }
         }
 
@@ -1408,7 +1408,7 @@ namespace Taz_trainer
                 checkAndWrite((IntPtr)0x00482F65, snowball_inj, snowball_inj.Length, new IntPtr());
                 byte[] eyes_view = { 0x68, 0x00, 0x00, 0xFA, 0x42, 0x6A, 0x00, 0x6A, 0x00, 0x6A, 0x00, 0x68, 0x2E, 0x0A, 0x7A, 0x5B, 0x53, 0xE8, 0x59, 0x90, 0xF9, 0xFF, 0x83, 0xC4, 0x18, 0xEB, 0x0B };
                 checkAndWrite((IntPtr)0x004E1C61, eyes_view, eyes_view.Length, new IntPtr());
-                message("Snowball Hack: On");
+                message("Snowball hack: ON");
             }
             else
             {
@@ -1420,7 +1420,7 @@ namespace Taz_trainer
                 checkAndWrite((IntPtr)0x00482F65, snowball_inj, snowball_inj.Length, new IntPtr());
                 byte[] eyes_view = { 0x8B, 0x8B, 0xCC, 0x01, 0x00, 0x00, 0x8B, 0x81, 0x94, 0x01, 0x00, 0x00, 0x85, 0xC0, 0x74, 0x16, 0x68, 0x00, 0x00, 0xFA, 0x42, 0x6A, 0x00, 0x6A, 0x00, 0x6A, 0x00 };
                 checkAndWrite((IntPtr)0x004E1C61, eyes_view, eyes_view.Length, new IntPtr());
-                message("Snowball Hack: Off");
+                message("Snowball hack: OFF");
             }
         }
 
@@ -1433,7 +1433,7 @@ namespace Taz_trainer
                 byte[] bytes = { 0xC3, 0x90, 0x90, 0x90 };
                 checkAndWrite((IntPtr)0x0042D410, bytes, bytes.Length, new IntPtr());
 
-                message("Unsinkability: On");
+                message("Unsinkability mode: ON");
             }
             else
             {
@@ -1441,7 +1441,7 @@ namespace Taz_trainer
                 byte[] bytes = { 0x8B, 0x4C, 0x24, 0x04 };
                 checkAndWrite((IntPtr)0x0042D410, bytes, bytes.Length, new IntPtr());
 
-                message("Unsinkability: Off");
+                message("Unsinkability mode: OFF");
             }
         }
 
@@ -1453,7 +1453,7 @@ namespace Taz_trainer
                 byte[] bytes = { 0x01, 0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00 };
                 checkAndWrite((IntPtr)0x00655E00, bytes, bytes.Length, new IntPtr());
 
-                message("Texture Filter: Nearest-Neighbour");
+                message("Texture filtering: NEAREST");
             }
             else
             {
@@ -1461,7 +1461,7 @@ namespace Taz_trainer
                 byte[] bytes = { 0x02, 0x00, 0x00, 0x00, 0x02, 0x00, 0x00, 0x00 };
                 checkAndWrite((IntPtr)0x00655E00, bytes, bytes.Length, new IntPtr());
 
-                message("Texture Filter: Linear");
+                message("Texture filtering: LINEAR");
             }
         }
 
@@ -1473,7 +1473,7 @@ namespace Taz_trainer
                 byte[] bytes = { 0x0D };
                 checkAndWrite((IntPtr)0x0057384C, bytes, bytes.Length, new IntPtr());
 
-                message("Show Wall Collisions: On");
+                message("Show wall collisions: ON");
             }
             else
             {
@@ -1481,7 +1481,7 @@ namespace Taz_trainer
                 byte[] bytes = { 0x05 };
                 checkAndWrite((IntPtr)0x0057384C, bytes, bytes.Length, new IntPtr());
 
-                message("Show Wall Collisions: Off");
+                message("Show wall collisions: OFF");
             }
         }
 
@@ -1527,7 +1527,7 @@ namespace Taz_trainer
                 byte[] bytes = { 0x01 };
                 checkAndWrite((IntPtr)0x006F4CAA, bytes, bytes.Length, new IntPtr());
 
-                message("Debug Info: On");
+                message("Debug info: ON");
             }
             else
             {
@@ -1535,7 +1535,7 @@ namespace Taz_trainer
                 byte[] bytes = { 0x00 };
                 checkAndWrite((IntPtr)0x006F4CAA, bytes, bytes.Length, new IntPtr());
 
-                message("Debug Info: Off");
+                message("Debug info: OFF");
             }
         }
 
@@ -1546,7 +1546,7 @@ namespace Taz_trainer
             check = checkAndRead((IntPtr)0x005F6E00, check, check.Length, new IntPtr());
             if (check[0] == 0)
             {
-                message("Coop Patch required");
+                message("'Coop patch' required");
                 return;
             }
 
@@ -1569,7 +1569,7 @@ namespace Taz_trainer
                 byte[] coopcode = { 0xA0, 0xA8, 0x8B, 0x6C, 0x00, 0x3C, 0x0C, 0x0F, 0x85, 0x0C, 0x00, 0x00, 0x00, 0xB0, 0x00, 0xA2, 0x57, 0x4A, 0x6F, 0x00, 0xE9, 0x07, 0x00, 0x00, 0x00, 0xC6, 0x05, 0x54, 0x4A, 0x6F, 0x00, 0x02, 0xFF, 0x35, 0xA8, 0x8B, 0x6C, 0x00, 0xE8, 0x85, 0xEA, 0xEA, 0xFF, 0x83, 0xC4, 0x04, 0xC3 };
                 checkAndWrite((IntPtr)0x005F6900, coopcode, coopcode.Length, new IntPtr());
 
-                message("Cooperative Mode: On");
+                message("Cooperative mode: ON");
             }
             else
             {
@@ -1585,7 +1585,7 @@ namespace Taz_trainer
                 byte[] coopcode = { 0xA0, 0xA8, 0x8B, 0x6C, 0x00, 0x3C, 0x0C, 0x0F, 0x85, 0x0C, 0x00, 0x00, 0x00, 0xB0, 0x01, 0xA2, 0x57, 0x4A, 0x6F, 0x00, 0xE9, 0x07, 0x00, 0x00, 0x00, 0xC6, 0x05, 0x54, 0x4A, 0x6F, 0x00, 0x01, 0xFF, 0x35, 0xA8, 0x8B, 0x6C, 0x00, 0xE8, 0x85, 0xEA, 0xEA, 0xFF, 0x83, 0xC4, 0x04, 0xC3 };
                 checkAndWrite((IntPtr)0x005F6900, coopcode, coopcode.Length, new IntPtr());
 
-                message("Cooperative Mode: Off");
+                message("Cooperative mode: OFF");
             }
 
             byte[] injectionFlag = { 0x01 };
@@ -1601,14 +1601,14 @@ namespace Taz_trainer
                 byte[] bytes = { 0xEB, 0x0D };
                 checkAndWrite((IntPtr)0x0041B87B, bytes, bytes.Length, new IntPtr());
 
-                message("Undestructible Mode: On");
+                message("Undestructible mode: ON");
             }
             else
             {
                 byte[] bytes = { 0x75, 0x16 };
                 checkAndWrite((IntPtr)0x0041B87B, bytes, bytes.Length, new IntPtr());
 
-                message("Undestructible Mode: Off");
+                message("Undestructible mode: OFF");
             }
         }
 
@@ -1621,14 +1621,14 @@ namespace Taz_trainer
                 byte[] bytes = { 0xB9, 0x01, 0x00, 0x00, 0x00, 0x90 }; // Alt Undestructible - 0xB9, 0x01, 0x00, 0x00, 0x00, 0x90
                 checkAndWrite((IntPtr)0x0041B93C, bytes, bytes.Length, new IntPtr()); // mov ecx,1; nop
 
-                message("Bulldozer Mode: On");
+                message("Bulldozer mode: ON");
             }
             else
             {
                 byte[] bytes = { 0x0F, 0x87, 0x48, 0xFF, 0xFF, 0xFF }; // Original
                 checkAndWrite((IntPtr)0x0041B93C, bytes, bytes.Length, new IntPtr()); // ja def_41B942 
 
-                message("Bulldozer Mode: Off");
+                message("Bulldozer mode: OFF");
             }
         }
 
@@ -1649,7 +1649,7 @@ namespace Taz_trainer
                     byte[] bytes3 = { 0x05 };
                     checkAndWrite((IntPtr)0x005F66D2, bytes3, bytes3.Length, new IntPtr());
 
-                    message("Legacy Lighting: On (Unstable)");
+                    message("Legacy lighting: ON (unstable)");
                 }
                 else
                 {
@@ -1657,7 +1657,7 @@ namespace Taz_trainer
                     byte[] bytes3 = { 0x04 };
                     checkAndWrite((IntPtr)0x005F66D2, bytes3, bytes3.Length, new IntPtr());
 
-                    message("Legacy Lighting: Off (Unstable)");
+                    message("Legacy lighting: OFF (unstable)");
                 }
             }
             else
@@ -1667,7 +1667,7 @@ namespace Taz_trainer
                 check = checkAndRead((IntPtr)0x005F6B00, check, check.Length, new IntPtr());
                 if (check[0] == 0)
                 {
-                    message("Advanced Cheats patch required");
+                    message("'Advanced cheats' patch required");
                     return;
                 }
 
@@ -1688,7 +1688,7 @@ namespace Taz_trainer
                     byte[] inj = { 0xE9, 0x78, 0x41, 0x12, 0x00 };
                     checkAndWrite((IntPtr)0x004D2553, inj, inj.Length, new IntPtr());
 
-                    message("Airbrush Shading: On");
+                    message("Airbrush shading: ON");
                 }
                 else
                 {
@@ -1701,7 +1701,7 @@ namespace Taz_trainer
                     byte[] inj = { 0x8B, 0x4C, 0x24, 0x38, 0x5F };
                     checkAndWrite((IntPtr)0x004D2553, inj, inj.Length, new IntPtr());
 
-                    message("Airbrush Shading: Off");
+                    message("Airbrush shading: OFF");
                 }
 
                 byte[] injectionFlag = { 0x01 };
@@ -1738,7 +1738,7 @@ namespace Taz_trainer
                 fpsPatch[0] = 1;
                 checkAndWrite((IntPtr)0x00655500, fpsPatch, fpsPatch.Length, new IntPtr());
 
-                message("Framerate Limit: " + numericFpsCap.Value.ToString() + " FPS");
+                message("Framerate limit: " + numericFpsCap.Value.ToString() + " FPS");
             }
             else
             {
@@ -1750,7 +1750,7 @@ namespace Taz_trainer
                 fpsPatch[0] = 0;
                 checkAndWrite((IntPtr)0x00655500, fpsPatch, fpsPatch.Length, new IntPtr());
 
-                message("Unlimited Framerate");
+                message("Unlimited framerate");
             }
         }
 
@@ -1766,7 +1766,7 @@ namespace Taz_trainer
             }
             else
             {
-                message("Unlimited Framerate (F9 to Toggle)");
+                message("Unlimited framerate (F9 to toggle)");
             }
         }
 
@@ -1782,7 +1782,7 @@ namespace Taz_trainer
             }
             else
             {
-                message("Unlimited Framerate (F9 to Toggle)");
+                message("Unlimited framerate (F9 to toggle)");
             }
         }
 
@@ -1806,7 +1806,7 @@ namespace Taz_trainer
                 byte[] injectionFlag = { 0x01 };
                 checkAndWrite((IntPtr)0x00655510, injectionFlag, injectionFlag.Length, new IntPtr());
 
-                message("FOV: " + numericFoV.Value.ToString());
+                message("Field of view: " + numericFoV.Value.ToString());
             }
             else
             {
@@ -1827,7 +1827,7 @@ namespace Taz_trainer
                 fovPatch[0] = 0x01;
                 checkAndWrite((IntPtr)0x00655520, fovPatch, fovPatch.Length, new IntPtr());
 
-                message("FOV: " + numericFoV.Value.ToString());
+                message("Field of view: " + numericFoV.Value.ToString());
             }
         }
 
@@ -1851,7 +1851,7 @@ namespace Taz_trainer
                 byte[] injectionFlag = { 0x01 };
                 checkAndWrite((IntPtr)0x00655510, injectionFlag, injectionFlag.Length, new IntPtr());
 
-                message("FOV: " + numericFoV.Value.ToString());
+                message("Field of view: " + numericFoV.Value.ToString());
             }
             else
             {
@@ -1872,7 +1872,7 @@ namespace Taz_trainer
                 fovPatch[0] = 0x01;
                 checkAndWrite((IntPtr)0x00655520, fovPatch, fovPatch.Length, new IntPtr());
 
-                message("FOV: " + numericFoV.Value.ToString());
+                message("Field of view: " + numericFoV.Value.ToString());
             }
         }
 
@@ -5229,7 +5229,7 @@ namespace Taz_trainer
             check = checkAndRead((IntPtr)0x005F6B00, check, check.Length, new IntPtr());
             if (check[0] == 0)
             {
-                message("Advanced Cheats patch required");
+                message("'Advanced cheats' patch required");
                 return;
             }
 
@@ -6149,7 +6149,7 @@ namespace Taz_trainer
             byte[] reslevel = { 0xFF, 0x35, 0xA8, 0x8B, 0x6C, 0x00, 0xE8, 0xA5, 0xEA, 0xEA, 0xFF, 0x83, 0xC4, 0x04, 0xC3 };
             checkAndWrite((IntPtr)0x005F6900, reslevel, reslevel.Length, new IntPtr());
 
-            message("Reset Level Progress");
+            message("Reset current level");
 
             byte[] injectionFlag = { 0x01 };
             checkAndWrite((IntPtr)0x00655510, injectionFlag, injectionFlag.Length, new IntPtr());
@@ -6240,7 +6240,7 @@ namespace Taz_trainer
                     {
                         // Should not happen due patch unavailability
                         if(popupAchievements.Checked == true)
-                            message("Achievements not available in Trainer game mode");
+                            message("Achievements are not available for trainer mode");
                         return;
                     }
                     
@@ -6290,7 +6290,7 @@ namespace Taz_trainer
 
             UpdateAchievementsTable();
 
-            string AchievementMessage = "Reset All Achievements";
+            string AchievementMessage = "Reset all achievements";
             message(AchievementMessage);
             this.toolStripStatusLabel.Text = AchievementMessage;
             this.toolStripStatusLabel.ForeColor = System.Drawing.Color.Green;
