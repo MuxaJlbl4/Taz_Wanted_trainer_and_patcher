@@ -257,6 +257,39 @@
             this.achievementIcons = new System.Windows.Forms.ImageList(this.components);
             this.challTab = new System.Windows.Forms.TabPage();
             this.trainerTab = new System.Windows.Forms.TabPage();
+            this.tableLayoutPanelTrainer0 = new System.Windows.Forms.TableLayoutPanel();
+            this.dbgCheatsTrainerGroup = new System.Windows.Forms.GroupBox();
+            this.tableLayoutPanelTrainer00 = new System.Windows.Forms.TableLayoutPanel();
+            this.dbgCheat00 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat01 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat02 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat03 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat04 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat05 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat06 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat07 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat08 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat09 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat10 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat11 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat12 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat13 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat14 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat15 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat16 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat17 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat18 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat19 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat20 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat21 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat22 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat23 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat24 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat25 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat26 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat27 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat28 = new System.Windows.Forms.CheckBox();
+            this.dbgCheat29 = new System.Windows.Forms.CheckBox();
             this.advancedTab = new System.Windows.Forms.TabPage();
             this.actorsTrainerGroup = new System.Windows.Forms.GroupBox();
             this.tableLayoutPanel1Advanced = new System.Windows.Forms.TableLayoutPanel();
@@ -421,6 +454,9 @@
             this.tableLayoutPanelAchievements1.SuspendLayout();
             this.tableLayoutPanelAchievements11.SuspendLayout();
             this.trainerTab.SuspendLayout();
+            this.tableLayoutPanelTrainer0.SuspendLayout();
+            this.dbgCheatsTrainerGroup.SuspendLayout();
+            this.tableLayoutPanelTrainer00.SuspendLayout();
             this.advancedTab.SuspendLayout();
             this.actorsTrainerGroup.SuspendLayout();
             this.tableLayoutPanel1Advanced.SuspendLayout();
@@ -506,7 +542,7 @@
             this.tableLayoutPanelTrainer.RowCount = 2;
             this.tableLayoutPanelTrainer.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
             this.tableLayoutPanelTrainer.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tableLayoutPanelTrainer.Size = new System.Drawing.Size(1076, 616);
+            this.tableLayoutPanelTrainer.Size = new System.Drawing.Size(645, 616);
             this.tableLayoutPanelTrainer.TabIndex = 1;
             // 
             // cheatsTrainerGroup
@@ -517,7 +553,7 @@
             this.cheatsTrainerGroup.Font = new System.Drawing.Font("Comic Sans MS", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.cheatsTrainerGroup.Location = new System.Drawing.Point(3, 3);
             this.cheatsTrainerGroup.Name = "cheatsTrainerGroup";
-            this.cheatsTrainerGroup.Size = new System.Drawing.Size(532, 302);
+            this.cheatsTrainerGroup.Size = new System.Drawing.Size(316, 302);
             this.cheatsTrainerGroup.TabIndex = 0;
             this.cheatsTrainerGroup.TabStop = false;
             this.cheatsTrainerGroup.Text = "Hacks";
@@ -544,7 +580,7 @@
             this.tableLayoutPanelTrainer1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28531F));
             this.tableLayoutPanelTrainer1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28531F));
             this.tableLayoutPanelTrainer1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28531F));
-            this.tableLayoutPanelTrainer1.Size = new System.Drawing.Size(526, 268);
+            this.tableLayoutPanelTrainer1.Size = new System.Drawing.Size(310, 268);
             this.tableLayoutPanelTrainer1.TabIndex = 1;
             // 
             // gameSpeed
@@ -556,13 +592,13 @@
             this.gameSpeed.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.gameSpeed.ImageKey = "station_clock.png";
             this.gameSpeed.ImageList = this.smallButtonIcons;
-            this.gameSpeed.Location = new System.Drawing.Point(63, 176);
+            this.gameSpeed.Location = new System.Drawing.Point(0, 176);
             this.gameSpeed.Margin = new System.Windows.Forms.Padding(0);
             this.gameSpeed.Name = "gameSpeed";
-            this.gameSpeed.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.gameSpeed.Size = new System.Drawing.Size(400, 44);
+            this.gameSpeed.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.gameSpeed.Size = new System.Drawing.Size(310, 44);
             this.gameSpeed.TabIndex = 50;
-            this.gameSpeed.Text = "       -/=     Adjust Time Scale";
+            this.gameSpeed.Text = "    -/=   Adjust Time Scale";
             this.gameSpeed.UseVisualStyleBackColor = false;
             // 
             // smallButtonIcons
@@ -630,13 +666,13 @@
             this.invisibility.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.invisibility.ImageKey = "spookyeyes.png";
             this.invisibility.ImageList = this.smallButtonIcons;
-            this.invisibility.Location = new System.Drawing.Point(63, 0);
+            this.invisibility.Location = new System.Drawing.Point(0, 0);
             this.invisibility.Margin = new System.Windows.Forms.Padding(0);
             this.invisibility.Name = "invisibility";
-            this.invisibility.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.invisibility.Size = new System.Drawing.Size(400, 44);
+            this.invisibility.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.invisibility.Size = new System.Drawing.Size(310, 44);
             this.invisibility.TabIndex = 10;
-            this.invisibility.Text = "       F1      Invisibility Mode";
+            this.invisibility.Text = "    F1    Invisibility Mode";
             this.invisibility.UseVisualStyleBackColor = false;
             this.invisibility.CheckedChanged += new System.EventHandler(this.invisibility_CheckedChanged);
             // 
@@ -649,13 +685,13 @@
             this.freezeLevelTimer.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.freezeLevelTimer.ImageKey = "clock.png";
             this.freezeLevelTimer.ImageList = this.smallButtonIcons;
-            this.freezeLevelTimer.Location = new System.Drawing.Point(63, 132);
+            this.freezeLevelTimer.Location = new System.Drawing.Point(0, 132);
             this.freezeLevelTimer.Margin = new System.Windows.Forms.Padding(0);
             this.freezeLevelTimer.Name = "freezeLevelTimer";
-            this.freezeLevelTimer.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.freezeLevelTimer.Size = new System.Drawing.Size(400, 44);
+            this.freezeLevelTimer.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.freezeLevelTimer.Size = new System.Drawing.Size(310, 44);
             this.freezeLevelTimer.TabIndex = 40;
-            this.freezeLevelTimer.Text = "       F4      Stop Timers && Boxes";
+            this.freezeLevelTimer.Text = "    F4    Stop Timers && Boxes";
             this.freezeLevelTimer.UseVisualStyleBackColor = false;
             this.freezeLevelTimer.CheckedChanged += new System.EventHandler(this.freezeLevelTimer_CheckedChanged);
             // 
@@ -668,13 +704,13 @@
             this.superBelchCan.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.superBelchCan.ImageKey = "greenbubble.png";
             this.superBelchCan.ImageList = this.smallButtonIcons;
-            this.superBelchCan.Location = new System.Drawing.Point(63, 44);
+            this.superBelchCan.Location = new System.Drawing.Point(0, 44);
             this.superBelchCan.Margin = new System.Windows.Forms.Padding(0);
             this.superBelchCan.Name = "superBelchCan";
-            this.superBelchCan.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.superBelchCan.Size = new System.Drawing.Size(400, 44);
+            this.superBelchCan.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.superBelchCan.Size = new System.Drawing.Size(310, 44);
             this.superBelchCan.TabIndex = 20;
-            this.superBelchCan.Text = "       F2      Burp Hack Mode";
+            this.superBelchCan.Text = "    F2    Burp Hack Mode";
             this.superBelchCan.UseVisualStyleBackColor = false;
             this.superBelchCan.CheckedChanged += new System.EventHandler(this.superBelchCan_CheckedChanged);
             // 
@@ -687,13 +723,13 @@
             this.superJump.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.superJump.ImageKey = "basketball.png";
             this.superJump.ImageList = this.smallButtonIcons;
-            this.superJump.Location = new System.Drawing.Point(63, 88);
+            this.superJump.Location = new System.Drawing.Point(0, 88);
             this.superJump.Margin = new System.Windows.Forms.Padding(0);
             this.superJump.Name = "superJump";
-            this.superJump.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.superJump.Size = new System.Drawing.Size(400, 44);
+            this.superJump.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.superJump.Size = new System.Drawing.Size(310, 44);
             this.superJump.TabIndex = 30;
-            this.superJump.Text = "       F3      Jump Hack Mode";
+            this.superJump.Text = "    F3    Jump Hack Mode";
             this.superJump.UseVisualStyleBackColor = false;
             this.superJump.CheckedChanged += new System.EventHandler(this.superJump_CheckedChanged);
             // 
@@ -706,13 +742,13 @@
             this.spitHack.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.spitHack.ImageKey = "snow2.png";
             this.spitHack.ImageList = this.smallButtonIcons;
-            this.spitHack.Location = new System.Drawing.Point(63, 221);
+            this.spitHack.Location = new System.Drawing.Point(0, 221);
             this.spitHack.Margin = new System.Windows.Forms.Padding(0);
             this.spitHack.Name = "spitHack";
-            this.spitHack.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.spitHack.Size = new System.Drawing.Size(400, 45);
+            this.spitHack.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.spitHack.Size = new System.Drawing.Size(310, 45);
             this.spitHack.TabIndex = 60;
-            this.spitHack.Text = "       BkSp    Snowball Hack";
+            this.spitHack.Text = "    BkSp  Snowball Hack";
             this.spitHack.UseVisualStyleBackColor = false;
             this.spitHack.CheckedChanged += new System.EventHandler(this.spitHack_CheckedChanged);
             // 
@@ -724,7 +760,7 @@
             this.hacksTrainerGroup.Font = new System.Drawing.Font("Comic Sans MS", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.hacksTrainerGroup.Location = new System.Drawing.Point(3, 311);
             this.hacksTrainerGroup.Name = "hacksTrainerGroup";
-            this.hacksTrainerGroup.Size = new System.Drawing.Size(532, 302);
+            this.hacksTrainerGroup.Size = new System.Drawing.Size(316, 302);
             this.hacksTrainerGroup.TabIndex = 1;
             this.hacksTrainerGroup.TabStop = false;
             this.hacksTrainerGroup.Text = "Debug";
@@ -751,7 +787,7 @@
             this.tableLayoutPanelTrainer2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28769F));
-            this.tableLayoutPanelTrainer2.Size = new System.Drawing.Size(526, 268);
+            this.tableLayoutPanelTrainer2.Size = new System.Drawing.Size(310, 268);
             this.tableLayoutPanelTrainer2.TabIndex = 2;
             // 
             // debugMenu
@@ -763,13 +799,13 @@
             this.debugMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.debugMenu.ImageKey = "bombbit2.png";
             this.debugMenu.ImageList = this.smallButtonIcons;
-            this.debugMenu.Location = new System.Drawing.Point(63, 0);
+            this.debugMenu.Location = new System.Drawing.Point(0, 0);
             this.debugMenu.Margin = new System.Windows.Forms.Padding(0);
             this.debugMenu.Name = "debugMenu";
-            this.debugMenu.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.debugMenu.Size = new System.Drawing.Size(400, 44);
+            this.debugMenu.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.debugMenu.Size = new System.Drawing.Size(310, 44);
             this.debugMenu.TabIndex = 100;
-            this.debugMenu.Text = "       F5       Debug Menu";
+            this.debugMenu.Text = "    F5       Debug Console";
             this.debugMenu.UseVisualStyleBackColor = false;
             this.debugMenu.CheckedChanged += new System.EventHandler(this.debugMenu_CheckedChanged);
             // 
@@ -782,13 +818,13 @@
             this.savePos.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.savePos.ImageKey = "flag.png";
             this.savePos.ImageList = this.smallButtonIcons;
-            this.savePos.Location = new System.Drawing.Point(63, 88);
+            this.savePos.Location = new System.Drawing.Point(0, 88);
             this.savePos.Margin = new System.Windows.Forms.Padding(0);
             this.savePos.Name = "savePos";
-            this.savePos.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.savePos.Size = new System.Drawing.Size(400, 44);
+            this.savePos.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.savePos.Size = new System.Drawing.Size(310, 44);
             this.savePos.TabIndex = 120;
-            this.savePos.Text = "       Num⅓   Save/Load Position";
+            this.savePos.Text = "    Num⅓   Save/Load Position";
             this.savePos.UseVisualStyleBackColor = false;
             this.savePos.CheckedChanged += new System.EventHandler(this.savePos_CheckedChanged);
             // 
@@ -801,13 +837,13 @@
             this.flyCamera.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.flyCamera.ImageKey = "whackbit.png";
             this.flyCamera.ImageList = this.smallButtonIcons;
-            this.flyCamera.Location = new System.Drawing.Point(63, 44);
+            this.flyCamera.Location = new System.Drawing.Point(0, 44);
             this.flyCamera.Margin = new System.Windows.Forms.Padding(0);
             this.flyCamera.Name = "flyCamera";
-            this.flyCamera.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.flyCamera.Size = new System.Drawing.Size(400, 44);
+            this.flyCamera.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.flyCamera.Size = new System.Drawing.Size(310, 44);
             this.flyCamera.TabIndex = 110;
-            this.flyCamera.Text = "       Num0    Photo Mode";
+            this.flyCamera.Text = "    Num0    Photo Mode";
             this.flyCamera.UseVisualStyleBackColor = false;
             this.flyCamera.CheckedChanged += new System.EventHandler(this.flyCamera_CheckedChanged);
             // 
@@ -820,13 +856,13 @@
             this.flyMode.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.flyMode.ImageKey = "cloud.png";
             this.flyMode.ImageList = this.smallButtonIcons;
-            this.flyMode.Location = new System.Drawing.Point(63, 132);
+            this.flyMode.Location = new System.Drawing.Point(0, 132);
             this.flyMode.Margin = new System.Windows.Forms.Padding(0);
             this.flyMode.Name = "flyMode";
-            this.flyMode.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.flyMode.Size = new System.Drawing.Size(400, 44);
+            this.flyMode.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.flyMode.Size = new System.Drawing.Size(310, 44);
             this.flyMode.TabIndex = 130;
-            this.flyMode.Text = "       Num5    Fly Mode (Num⅑ ↑↓)";
+            this.flyMode.Text = "    Num5    Fly Mode (Num⅑)";
             this.flyMode.UseVisualStyleBackColor = false;
             this.flyMode.CheckedChanged += new System.EventHandler(this.flyMode_CheckedChanged);
             // 
@@ -839,13 +875,13 @@
             this.debugInfo.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.debugInfo.ImageKey = "subunkradar.png";
             this.debugInfo.ImageList = this.smallButtonIcons;
-            this.debugInfo.Location = new System.Drawing.Point(63, 176);
+            this.debugInfo.Location = new System.Drawing.Point(0, 176);
             this.debugInfo.Margin = new System.Windows.Forms.Padding(0);
             this.debugInfo.Name = "debugInfo";
-            this.debugInfo.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.debugInfo.Size = new System.Drawing.Size(400, 44);
+            this.debugInfo.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.debugInfo.Size = new System.Drawing.Size(310, 44);
             this.debugInfo.TabIndex = 140;
-            this.debugInfo.Text = "       NumDec Debug Info";
+            this.debugInfo.Text = "    NumDec Debug Info";
             this.debugInfo.UseVisualStyleBackColor = false;
             this.debugInfo.CheckedChanged += new System.EventHandler(this.debugInfo_CheckedChanged);
             // 
@@ -858,13 +894,13 @@
             this.screenshot.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.screenshot.ImageKey = "camera.png";
             this.screenshot.ImageList = this.smallButtonIcons;
-            this.screenshot.Location = new System.Drawing.Point(63, 221);
+            this.screenshot.Location = new System.Drawing.Point(0, 221);
             this.screenshot.Margin = new System.Windows.Forms.Padding(0);
             this.screenshot.Name = "screenshot";
-            this.screenshot.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.screenshot.Size = new System.Drawing.Size(400, 45);
+            this.screenshot.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.screenshot.Size = new System.Drawing.Size(310, 45);
             this.screenshot.TabIndex = 150;
-            this.screenshot.Text = "       PrtSc    Take Screenshot";
+            this.screenshot.Text = "    PrtSc    Take Screenshot";
             this.screenshot.UseVisualStyleBackColor = false;
             this.screenshot.CheckedChanged += new System.EventHandler(this.screenshot_CheckedChanged);
             // 
@@ -874,9 +910,9 @@
             this.graphicsTrainerGroup.Controls.Add(this.tableLayoutPanelTrainer3);
             this.graphicsTrainerGroup.Dock = System.Windows.Forms.DockStyle.Fill;
             this.graphicsTrainerGroup.Font = new System.Drawing.Font("Comic Sans MS", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.graphicsTrainerGroup.Location = new System.Drawing.Point(541, 3);
+            this.graphicsTrainerGroup.Location = new System.Drawing.Point(325, 3);
             this.graphicsTrainerGroup.Name = "graphicsTrainerGroup";
-            this.graphicsTrainerGroup.Size = new System.Drawing.Size(532, 302);
+            this.graphicsTrainerGroup.Size = new System.Drawing.Size(317, 302);
             this.graphicsTrainerGroup.TabIndex = 2;
             this.graphicsTrainerGroup.TabStop = false;
             this.graphicsTrainerGroup.Text = "Graphics";
@@ -903,7 +939,7 @@
             this.tableLayoutPanelTrainer3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28769F));
-            this.tableLayoutPanelTrainer3.Size = new System.Drawing.Size(526, 268);
+            this.tableLayoutPanelTrainer3.Size = new System.Drawing.Size(311, 268);
             this.tableLayoutPanelTrainer3.TabIndex = 2;
             // 
             // drawDistance
@@ -915,13 +951,13 @@
             this.drawDistance.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.drawDistance.ImageKey = "othereyeball.png";
             this.drawDistance.ImageList = this.smallButtonIcons;
-            this.drawDistance.Location = new System.Drawing.Point(63, 0);
+            this.drawDistance.Location = new System.Drawing.Point(0, 0);
             this.drawDistance.Margin = new System.Windows.Forms.Padding(0);
             this.drawDistance.Name = "drawDistance";
-            this.drawDistance.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.drawDistance.Size = new System.Drawing.Size(400, 44);
+            this.drawDistance.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.drawDistance.Size = new System.Drawing.Size(311, 44);
             this.drawDistance.TabIndex = 200;
-            this.drawDistance.Text = "       F6       Wall Hack";
+            this.drawDistance.Text = "    F6    Wall Hack";
             this.drawDistance.UseVisualStyleBackColor = false;
             this.drawDistance.CheckedChanged += new System.EventHandler(this.drawDistance_CheckedChanged);
             // 
@@ -934,13 +970,13 @@
             this.textureAlpha.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.textureAlpha.ImageKey = "ectoplasm.png";
             this.textureAlpha.ImageList = this.smallButtonIcons;
-            this.textureAlpha.Location = new System.Drawing.Point(63, 88);
+            this.textureAlpha.Location = new System.Drawing.Point(0, 88);
             this.textureAlpha.Margin = new System.Windows.Forms.Padding(0);
             this.textureAlpha.Name = "textureAlpha";
-            this.textureAlpha.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.textureAlpha.Size = new System.Drawing.Size(400, 44);
+            this.textureAlpha.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.textureAlpha.Size = new System.Drawing.Size(311, 44);
             this.textureAlpha.TabIndex = 220;
-            this.textureAlpha.Text = "       F8       Show Wall Collisions";
+            this.textureAlpha.Text = "    F8    Show Wall Collisions";
             this.textureAlpha.UseVisualStyleBackColor = false;
             this.textureAlpha.CheckedChanged += new System.EventHandler(this.textureAlpha_CheckedChanged);
             // 
@@ -953,13 +989,13 @@
             this.textureFilter.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.textureFilter.ImageKey = "rubixcube.png";
             this.textureFilter.ImageList = this.smallButtonIcons;
-            this.textureFilter.Location = new System.Drawing.Point(63, 44);
+            this.textureFilter.Location = new System.Drawing.Point(0, 44);
             this.textureFilter.Margin = new System.Windows.Forms.Padding(0);
             this.textureFilter.Name = "textureFilter";
-            this.textureFilter.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.textureFilter.Size = new System.Drawing.Size(400, 44);
+            this.textureFilter.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.textureFilter.Size = new System.Drawing.Size(311, 44);
             this.textureFilter.TabIndex = 210;
-            this.textureFilter.Text = "       F7       Texture Filtering";
+            this.textureFilter.Text = "    F7    Texture Filtering";
             this.textureFilter.UseVisualStyleBackColor = false;
             this.textureFilter.CheckedChanged += new System.EventHandler(this.textureFilter_CheckedChanged);
             // 
@@ -972,13 +1008,13 @@
             this.fpsCap.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.fpsCap.ImageKey = "dial.png";
             this.fpsCap.ImageList = this.smallButtonIcons;
-            this.fpsCap.Location = new System.Drawing.Point(63, 132);
+            this.fpsCap.Location = new System.Drawing.Point(0, 132);
             this.fpsCap.Margin = new System.Windows.Forms.Padding(0);
             this.fpsCap.Name = "fpsCap";
-            this.fpsCap.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.fpsCap.Size = new System.Drawing.Size(400, 44);
+            this.fpsCap.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.fpsCap.Size = new System.Drawing.Size(311, 44);
             this.fpsCap.TabIndex = 230;
-            this.fpsCap.Text = "       F9       FPS Cap (*/ - ↑↓)";
+            this.fpsCap.Text = "    F9    FPS Cap (Num/Num*)";
             this.fpsCap.UseVisualStyleBackColor = false;
             this.fpsCap.CheckedChanged += new System.EventHandler(this.fpsCap_CheckedChanged);
             // 
@@ -991,13 +1027,13 @@
             this.smoothLighting.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.smoothLighting.ImageKey = "diamond.png";
             this.smoothLighting.ImageList = this.smallButtonIcons;
-            this.smoothLighting.Location = new System.Drawing.Point(63, 176);
+            this.smoothLighting.Location = new System.Drawing.Point(0, 176);
             this.smoothLighting.Margin = new System.Windows.Forms.Padding(0);
             this.smoothLighting.Name = "smoothLighting";
-            this.smoothLighting.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.smoothLighting.Size = new System.Drawing.Size(400, 44);
+            this.smoothLighting.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.smoothLighting.Size = new System.Drawing.Size(311, 44);
             this.smoothLighting.TabIndex = 240;
-            this.smoothLighting.Text = "       F10     Airbrush Shading";
+            this.smoothLighting.Text = "    F10   Airbrush Shading";
             this.smoothLighting.UseVisualStyleBackColor = false;
             this.smoothLighting.CheckedChanged += new System.EventHandler(this.SmoothLighting_CheckedChanged);
             // 
@@ -1010,13 +1046,13 @@
             this.fov.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.fov.ImageKey = "swatshades.png";
             this.fov.ImageList = this.smallButtonIcons;
-            this.fov.Location = new System.Drawing.Point(63, 221);
+            this.fov.Location = new System.Drawing.Point(0, 221);
             this.fov.Margin = new System.Windows.Forms.Padding(0);
             this.fov.Name = "fov";
-            this.fov.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.fov.Size = new System.Drawing.Size(400, 45);
+            this.fov.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.fov.Size = new System.Drawing.Size(311, 45);
             this.fov.TabIndex = 250;
-            this.fov.Text = "       Num±   Field of View (↑↓)";
+            this.fov.Text = "    Num± Field of View";
             this.fov.UseVisualStyleBackColor = false;
             // 
             // gameplayTrainerGroup
@@ -1025,9 +1061,9 @@
             this.gameplayTrainerGroup.Controls.Add(this.tableLayoutPanelTrainer4);
             this.gameplayTrainerGroup.Dock = System.Windows.Forms.DockStyle.Fill;
             this.gameplayTrainerGroup.Font = new System.Drawing.Font("Comic Sans MS", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.gameplayTrainerGroup.Location = new System.Drawing.Point(541, 311);
+            this.gameplayTrainerGroup.Location = new System.Drawing.Point(325, 311);
             this.gameplayTrainerGroup.Name = "gameplayTrainerGroup";
-            this.gameplayTrainerGroup.Size = new System.Drawing.Size(532, 302);
+            this.gameplayTrainerGroup.Size = new System.Drawing.Size(317, 302);
             this.gameplayTrainerGroup.TabIndex = 3;
             this.gameplayTrainerGroup.TabStop = false;
             this.gameplayTrainerGroup.Text = "Gameplay";
@@ -1054,7 +1090,7 @@
             this.tableLayoutPanelTrainer4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28483F));
             this.tableLayoutPanelTrainer4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 14.28769F));
-            this.tableLayoutPanelTrainer4.Size = new System.Drawing.Size(526, 268);
+            this.tableLayoutPanelTrainer4.Size = new System.Drawing.Size(311, 268);
             this.tableLayoutPanelTrainer4.TabIndex = 2;
             // 
             // ballMode
@@ -1066,13 +1102,13 @@
             this.ballMode.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.ballMode.ImageKey = "indyhat.png";
             this.ballMode.ImageList = this.smallButtonIcons;
-            this.ballMode.Location = new System.Drawing.Point(63, 44);
+            this.ballMode.Location = new System.Drawing.Point(0, 44);
             this.ballMode.Margin = new System.Windows.Forms.Padding(0);
             this.ballMode.Name = "ballMode";
-            this.ballMode.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.ballMode.Size = new System.Drawing.Size(400, 44);
+            this.ballMode.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.ballMode.Size = new System.Drawing.Size(311, 44);
             this.ballMode.TabIndex = 310;
-            this.ballMode.Text = "       F12     Player (PgUp/Dn ↑↓)";
+            this.ballMode.Text = "    F12   Player (PgUp/PgDn)";
             this.ballMode.UseVisualStyleBackColor = false;
             this.ballMode.CheckedChanged += new System.EventHandler(this.ballMode_CheckedChanged);
             // 
@@ -1085,13 +1121,13 @@
             this.coopMode.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.coopMode.ImageKey = "bow.png";
             this.coopMode.ImageList = this.smallButtonIcons;
-            this.coopMode.Location = new System.Drawing.Point(63, 0);
+            this.coopMode.Location = new System.Drawing.Point(0, 0);
             this.coopMode.Margin = new System.Windows.Forms.Padding(0);
             this.coopMode.Name = "coopMode";
-            this.coopMode.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.coopMode.Size = new System.Drawing.Size(400, 44);
+            this.coopMode.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.coopMode.Size = new System.Drawing.Size(311, 44);
             this.coopMode.TabIndex = 300;
-            this.coopMode.Text = "       F11     Cooperative Mode";
+            this.coopMode.Text = "    F11   Cooperative Mode";
             this.coopMode.UseVisualStyleBackColor = false;
             this.coopMode.CheckedChanged += new System.EventHandler(this.disallowJump_CheckedChanged);
             // 
@@ -1104,13 +1140,13 @@
             this.undestructibleWorld.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.undestructibleWorld.ImageKey = "goldnugget.png";
             this.undestructibleWorld.ImageList = this.smallButtonIcons;
-            this.undestructibleWorld.Location = new System.Drawing.Point(63, 88);
+            this.undestructibleWorld.Location = new System.Drawing.Point(0, 88);
             this.undestructibleWorld.Margin = new System.Windows.Forms.Padding(0);
             this.undestructibleWorld.Name = "undestructibleWorld";
-            this.undestructibleWorld.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.undestructibleWorld.Size = new System.Drawing.Size(400, 44);
+            this.undestructibleWorld.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.undestructibleWorld.Size = new System.Drawing.Size(311, 44);
             this.undestructibleWorld.TabIndex = 320;
-            this.undestructibleWorld.Text = "       Home   Indestructible Mode";
+            this.undestructibleWorld.Text = "    Home Indestructible Mode";
             this.undestructibleWorld.UseVisualStyleBackColor = false;
             this.undestructibleWorld.CheckedChanged += new System.EventHandler(this.undestructibleWorld_CheckedChanged);
             // 
@@ -1123,13 +1159,13 @@
             this.bulldozerMode.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.bulldozerMode.ImageKey = "geniebottle.png";
             this.bulldozerMode.ImageList = this.smallButtonIcons;
-            this.bulldozerMode.Location = new System.Drawing.Point(63, 132);
+            this.bulldozerMode.Location = new System.Drawing.Point(0, 132);
             this.bulldozerMode.Margin = new System.Windows.Forms.Padding(0);
             this.bulldozerMode.Name = "bulldozerMode";
-            this.bulldozerMode.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.bulldozerMode.Size = new System.Drawing.Size(400, 44);
+            this.bulldozerMode.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.bulldozerMode.Size = new System.Drawing.Size(311, 44);
             this.bulldozerMode.TabIndex = 330;
-            this.bulldozerMode.Text = "       End     Bulldozer Mode";
+            this.bulldozerMode.Text = "    End   Bulldozer Mode";
             this.bulldozerMode.UseVisualStyleBackColor = false;
             this.bulldozerMode.CheckedChanged += new System.EventHandler(this.bulldozerMode_CheckedChanged);
             // 
@@ -1142,13 +1178,13 @@
             this.unsinkabilityMode.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.unsinkabilityMode.ImageKey = "tazwaterdrop.png";
             this.unsinkabilityMode.ImageList = this.smallButtonIcons;
-            this.unsinkabilityMode.Location = new System.Drawing.Point(63, 176);
+            this.unsinkabilityMode.Location = new System.Drawing.Point(0, 176);
             this.unsinkabilityMode.Margin = new System.Windows.Forms.Padding(0);
             this.unsinkabilityMode.Name = "unsinkabilityMode";
-            this.unsinkabilityMode.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.unsinkabilityMode.Size = new System.Drawing.Size(400, 44);
+            this.unsinkabilityMode.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.unsinkabilityMode.Size = new System.Drawing.Size(311, 44);
             this.unsinkabilityMode.TabIndex = 340;
-            this.unsinkabilityMode.Text = "       Ins      Unsinkability Mode";
+            this.unsinkabilityMode.Text = "    Ins   Unsinkability Mode";
             this.unsinkabilityMode.UseVisualStyleBackColor = false;
             this.unsinkabilityMode.CheckedChanged += new System.EventHandler(this.unsinkabilityMode_CheckedChanged);
             // 
@@ -1161,13 +1197,13 @@
             this.resetLevel.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.resetLevel.ImageKey = "tntstick01.png";
             this.resetLevel.ImageList = this.smallButtonIcons;
-            this.resetLevel.Location = new System.Drawing.Point(63, 221);
+            this.resetLevel.Location = new System.Drawing.Point(0, 221);
             this.resetLevel.Margin = new System.Windows.Forms.Padding(0);
             this.resetLevel.Name = "resetLevel";
-            this.resetLevel.Padding = new System.Windows.Forms.Padding(30, 0, 0, 0);
-            this.resetLevel.Size = new System.Drawing.Size(400, 45);
+            this.resetLevel.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.resetLevel.Size = new System.Drawing.Size(311, 45);
             this.resetLevel.TabIndex = 350;
-            this.resetLevel.Text = "       Del      Reset Current Level";
+            this.resetLevel.Text = "    Del   Reset Current Level";
             this.resetLevel.UseVisualStyleBackColor = false;
             this.resetLevel.CheckedChanged += new System.EventHandler(this.resetLevel_CheckedChanged);
             // 
@@ -1581,8 +1617,8 @@
             // tableLayoutPanelPatcherInput1
             // 
             this.tableLayoutPanelPatcherInput1.ColumnCount = 2;
-            this.tableLayoutPanelPatcherInput1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 51F));
             this.tableLayoutPanelPatcherInput1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 49F));
+            this.tableLayoutPanelPatcherInput1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 51F));
             this.tableLayoutPanelPatcherInput1.Controls.Add(this.layout, 0, 0);
             this.tableLayoutPanelPatcherInput1.Controls.Add(this.layoutComboBox, 1, 0);
             this.tableLayoutPanelPatcherInput1.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -1601,9 +1637,9 @@
             this.layout.Location = new System.Drawing.Point(0, 7);
             this.layout.Margin = new System.Windows.Forms.Padding(0);
             this.layout.Name = "layout";
-            this.layout.Size = new System.Drawing.Size(121, 27);
+            this.layout.Size = new System.Drawing.Size(117, 27);
             this.layout.TabIndex = 0;
-            this.layout.Text = "Key Preset:";
+            this.layout.Text = "Preset:";
             // 
             // layoutComboBox
             // 
@@ -1614,11 +1650,11 @@
             this.layoutComboBox.Items.AddRange(new object[] {
             "Vanilla",
             "XInput",
-            "DS4"});
-            this.layoutComboBox.Location = new System.Drawing.Point(123, 1);
+            "DualSense"});
+            this.layoutComboBox.Location = new System.Drawing.Point(118, 1);
             this.layoutComboBox.Margin = new System.Windows.Forms.Padding(1);
             this.layoutComboBox.Name = "layoutComboBox";
-            this.layoutComboBox.Size = new System.Drawing.Size(116, 48);
+            this.layoutComboBox.Size = new System.Drawing.Size(121, 48);
             this.layoutComboBox.TabIndex = 90;
             // 
             // startupGroup
@@ -3169,7 +3205,7 @@
             // 
             // trainerTab
             // 
-            this.trainerTab.Controls.Add(this.tableLayoutPanelTrainer);
+            this.trainerTab.Controls.Add(this.tableLayoutPanelTrainer0);
             this.trainerTab.ImageKey = "dollar.png";
             this.trainerTab.Location = new System.Drawing.Point(4, 41);
             this.trainerTab.Margin = new System.Windows.Forms.Padding(0);
@@ -3177,6 +3213,663 @@
             this.trainerTab.Size = new System.Drawing.Size(1076, 616);
             this.trainerTab.TabIndex = 0;
             this.trainerTab.Text = "Trainer";
+            // 
+            // tableLayoutPanelTrainer0
+            // 
+            this.tableLayoutPanelTrainer0.ColumnCount = 2;
+            this.tableLayoutPanelTrainer0.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 60F));
+            this.tableLayoutPanelTrainer0.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 40F));
+            this.tableLayoutPanelTrainer0.Controls.Add(this.tableLayoutPanelTrainer, 0, 0);
+            this.tableLayoutPanelTrainer0.Controls.Add(this.dbgCheatsTrainerGroup, 1, 0);
+            this.tableLayoutPanelTrainer0.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tableLayoutPanelTrainer0.Location = new System.Drawing.Point(0, 0);
+            this.tableLayoutPanelTrainer0.Name = "tableLayoutPanelTrainer0";
+            this.tableLayoutPanelTrainer0.RowCount = 1;
+            this.tableLayoutPanelTrainer0.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tableLayoutPanelTrainer0.Size = new System.Drawing.Size(1076, 616);
+            this.tableLayoutPanelTrainer0.TabIndex = 2;
+            // 
+            // dbgCheatsTrainerGroup
+            // 
+            this.dbgCheatsTrainerGroup.BackColor = System.Drawing.Color.Transparent;
+            this.dbgCheatsTrainerGroup.Controls.Add(this.tableLayoutPanelTrainer00);
+            this.dbgCheatsTrainerGroup.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheatsTrainerGroup.Font = new System.Drawing.Font("Comic Sans MS", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheatsTrainerGroup.Location = new System.Drawing.Point(648, 3);
+            this.dbgCheatsTrainerGroup.Name = "dbgCheatsTrainerGroup";
+            this.dbgCheatsTrainerGroup.Size = new System.Drawing.Size(425, 610);
+            this.dbgCheatsTrainerGroup.TabIndex = 2;
+            this.dbgCheatsTrainerGroup.TabStop = false;
+            this.dbgCheatsTrainerGroup.Text = "In-Game Cheats";
+            // 
+            // tableLayoutPanelTrainer00
+            // 
+            this.tableLayoutPanelTrainer00.ColumnCount = 2;
+            this.tableLayoutPanelTrainer00.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tableLayoutPanelTrainer00.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat00, 0, 0);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat01, 0, 1);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat02, 0, 2);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat03, 0, 3);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat04, 0, 4);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat05, 0, 5);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat06, 0, 6);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat07, 0, 7);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat08, 0, 8);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat09, 0, 9);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat10, 0, 10);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat11, 0, 11);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat12, 0, 12);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat13, 0, 13);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat14, 0, 14);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat15, 1, 0);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat16, 1, 1);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat17, 1, 2);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat18, 1, 3);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat19, 1, 4);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat20, 1, 5);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat21, 1, 6);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat22, 1, 7);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat23, 1, 8);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat24, 1, 9);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat25, 1, 10);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat26, 1, 11);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat27, 1, 12);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat28, 1, 13);
+            this.tableLayoutPanelTrainer00.Controls.Add(this.dbgCheat29, 1, 14);
+            this.tableLayoutPanelTrainer00.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tableLayoutPanelTrainer00.Font = new System.Drawing.Font("Comic Sans MS", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.tableLayoutPanelTrainer00.Location = new System.Drawing.Point(3, 31);
+            this.tableLayoutPanelTrainer00.Margin = new System.Windows.Forms.Padding(0);
+            this.tableLayoutPanelTrainer00.Name = "tableLayoutPanelTrainer00";
+            this.tableLayoutPanelTrainer00.RowCount = 15;
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6.666667F));
+            this.tableLayoutPanelTrainer00.Size = new System.Drawing.Size(419, 576);
+            this.tableLayoutPanelTrainer00.TabIndex = 2;
+            // 
+            // dbgCheat00
+            // 
+            this.dbgCheat00.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat00.AutoCheck = false;
+            this.dbgCheat00.AutoEllipsis = true;
+            this.dbgCheat00.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat00.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat00.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat00.ImageKey = "othereyeball.png";
+            this.dbgCheat00.Location = new System.Drawing.Point(0, 0);
+            this.dbgCheat00.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat00.Name = "dbgCheat00";
+            this.dbgCheat00.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat00.Size = new System.Drawing.Size(209, 38);
+            this.dbgCheat00.TabIndex = 200;
+            this.dbgCheat00.Text = "❌ None";
+            this.dbgCheat00.UseVisualStyleBackColor = false;
+            this.dbgCheat00.Click += new System.EventHandler(this.dbgCheat00_Click);
+            // 
+            // dbgCheat01
+            // 
+            this.dbgCheat01.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat01.AutoCheck = false;
+            this.dbgCheat01.AutoEllipsis = true;
+            this.dbgCheat01.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat01.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat01.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat01.ImageKey = "othereyeball.png";
+            this.dbgCheat01.Location = new System.Drawing.Point(0, 38);
+            this.dbgCheat01.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat01.Name = "dbgCheat01";
+            this.dbgCheat01.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat01.Size = new System.Drawing.Size(209, 38);
+            this.dbgCheat01.TabIndex = 200;
+            this.dbgCheat01.Text = "📖 All Galleries";
+            this.dbgCheat01.UseVisualStyleBackColor = false;
+            this.dbgCheat01.Click += new System.EventHandler(this.dbgCheat01_Click);
+            // 
+            // dbgCheat02
+            // 
+            this.dbgCheat02.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat02.AutoCheck = false;
+            this.dbgCheat02.AutoEllipsis = true;
+            this.dbgCheat02.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat02.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat02.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat02.ImageKey = "othereyeball.png";
+            this.dbgCheat02.Location = new System.Drawing.Point(0, 76);
+            this.dbgCheat02.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat02.Name = "dbgCheat02";
+            this.dbgCheat02.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat02.Size = new System.Drawing.Size(209, 38);
+            this.dbgCheat02.TabIndex = 200;
+            this.dbgCheat02.Text = "👥 All 2P Boss Games";
+            this.dbgCheat02.UseVisualStyleBackColor = false;
+            this.dbgCheat02.Click += new System.EventHandler(this.dbgCheat02_Click);
+            // 
+            // dbgCheat03
+            // 
+            this.dbgCheat03.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat03.AutoCheck = false;
+            this.dbgCheat03.AutoEllipsis = true;
+            this.dbgCheat03.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat03.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat03.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat03.ImageKey = "othereyeball.png";
+            this.dbgCheat03.Location = new System.Drawing.Point(0, 114);
+            this.dbgCheat03.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat03.Name = "dbgCheat03";
+            this.dbgCheat03.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat03.Size = new System.Drawing.Size(209, 38);
+            this.dbgCheat03.TabIndex = 200;
+            this.dbgCheat03.Text = "🎮 All Bonus Games";
+            this.dbgCheat03.UseVisualStyleBackColor = false;
+            this.dbgCheat03.Click += new System.EventHandler(this.dbgCheat03_Click);
+            // 
+            // dbgCheat04
+            // 
+            this.dbgCheat04.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat04.AutoCheck = false;
+            this.dbgCheat04.AutoEllipsis = true;
+            this.dbgCheat04.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat04.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat04.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat04.ImageKey = "othereyeball.png";
+            this.dbgCheat04.Location = new System.Drawing.Point(0, 152);
+            this.dbgCheat04.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat04.Name = "dbgCheat04";
+            this.dbgCheat04.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat04.Size = new System.Drawing.Size(209, 38);
+            this.dbgCheat04.TabIndex = 200;
+            this.dbgCheat04.Text = "⌚ Digital Watch";
+            this.dbgCheat04.UseVisualStyleBackColor = false;
+            this.dbgCheat04.Click += new System.EventHandler(this.dbgCheat04_Click);
+            // 
+            // dbgCheat05
+            // 
+            this.dbgCheat05.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat05.AutoCheck = false;
+            this.dbgCheat05.AutoEllipsis = true;
+            this.dbgCheat05.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat05.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat05.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat05.ImageKey = "othereyeball.png";
+            this.dbgCheat05.Location = new System.Drawing.Point(0, 190);
+            this.dbgCheat05.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat05.Name = "dbgCheat05";
+            this.dbgCheat05.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat05.Size = new System.Drawing.Size(209, 38);
+            this.dbgCheat05.TabIndex = 200;
+            this.dbgCheat05.Text = "🚅 Turbo";
+            this.dbgCheat05.UseVisualStyleBackColor = false;
+            this.dbgCheat05.Click += new System.EventHandler(this.dbgCheat05_Click);
+            // 
+            // dbgCheat06
+            // 
+            this.dbgCheat06.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat06.AutoCheck = false;
+            this.dbgCheat06.AutoEllipsis = true;
+            this.dbgCheat06.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat06.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat06.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat06.ImageKey = "othereyeball.png";
+            this.dbgCheat06.Location = new System.Drawing.Point(0, 228);
+            this.dbgCheat06.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat06.Name = "dbgCheat06";
+            this.dbgCheat06.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat06.Size = new System.Drawing.Size(209, 38);
+            this.dbgCheat06.TabIndex = 200;
+            this.dbgCheat06.Text = "🐢 Slow-Mo";
+            this.dbgCheat06.UseVisualStyleBackColor = false;
+            this.dbgCheat06.Click += new System.EventHandler(this.dbgCheat06_Click);
+            // 
+            // dbgCheat07
+            // 
+            this.dbgCheat07.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat07.AutoCheck = false;
+            this.dbgCheat07.AutoEllipsis = true;
+            this.dbgCheat07.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat07.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat07.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat07.ImageKey = "othereyeball.png";
+            this.dbgCheat07.Location = new System.Drawing.Point(0, 266);
+            this.dbgCheat07.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat07.Name = "dbgCheat07";
+            this.dbgCheat07.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat07.Size = new System.Drawing.Size(209, 38);
+            this.dbgCheat07.TabIndex = 200;
+            this.dbgCheat07.Text = "🐌 Super Slow-Mo";
+            this.dbgCheat07.UseVisualStyleBackColor = false;
+            this.dbgCheat07.Click += new System.EventHandler(this.dbgCheat07_Click);
+            // 
+            // dbgCheat08
+            // 
+            this.dbgCheat08.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat08.AutoCheck = false;
+            this.dbgCheat08.AutoEllipsis = true;
+            this.dbgCheat08.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat08.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat08.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat08.ImageKey = "othereyeball.png";
+            this.dbgCheat08.Location = new System.Drawing.Point(0, 304);
+            this.dbgCheat08.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat08.Name = "dbgCheat08";
+            this.dbgCheat08.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat08.Size = new System.Drawing.Size(209, 38);
+            this.dbgCheat08.TabIndex = 200;
+            this.dbgCheat08.Text = "👀 Invisibility";
+            this.dbgCheat08.UseVisualStyleBackColor = false;
+            this.dbgCheat08.Click += new System.EventHandler(this.dbgCheat08_Click);
+            // 
+            // dbgCheat09
+            // 
+            this.dbgCheat09.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat09.AutoCheck = false;
+            this.dbgCheat09.AutoEllipsis = true;
+            this.dbgCheat09.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat09.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat09.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat09.ImageKey = "othereyeball.png";
+            this.dbgCheat09.Location = new System.Drawing.Point(0, 342);
+            this.dbgCheat09.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat09.Name = "dbgCheat09";
+            this.dbgCheat09.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat09.Size = new System.Drawing.Size(209, 38);
+            this.dbgCheat09.TabIndex = 200;
+            this.dbgCheat09.Text = "🛡️ Invincibility";
+            this.dbgCheat09.UseVisualStyleBackColor = false;
+            this.dbgCheat09.Click += new System.EventHandler(this.dbgCheat09_Click);
+            // 
+            // dbgCheat10
+            // 
+            this.dbgCheat10.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat10.AutoCheck = false;
+            this.dbgCheat10.AutoEllipsis = true;
+            this.dbgCheat10.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat10.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat10.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat10.ImageKey = "othereyeball.png";
+            this.dbgCheat10.Location = new System.Drawing.Point(0, 380);
+            this.dbgCheat10.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat10.Name = "dbgCheat10";
+            this.dbgCheat10.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat10.Size = new System.Drawing.Size(209, 38);
+            this.dbgCheat10.TabIndex = 200;
+            this.dbgCheat10.Text = "👓 Stereoscopic";
+            this.dbgCheat10.UseVisualStyleBackColor = false;
+            this.dbgCheat10.Click += new System.EventHandler(this.dbgCheat10_Click);
+            // 
+            // dbgCheat11
+            // 
+            this.dbgCheat11.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat11.AutoCheck = false;
+            this.dbgCheat11.AutoEllipsis = true;
+            this.dbgCheat11.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat11.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat11.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat11.ImageKey = "othereyeball.png";
+            this.dbgCheat11.Location = new System.Drawing.Point(0, 418);
+            this.dbgCheat11.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat11.Name = "dbgCheat11";
+            this.dbgCheat11.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat11.Size = new System.Drawing.Size(209, 38);
+            this.dbgCheat11.TabIndex = 200;
+            this.dbgCheat11.Text = "🕶️ Grey Stereoscopic";
+            this.dbgCheat11.UseVisualStyleBackColor = false;
+            this.dbgCheat11.Click += new System.EventHandler(this.dbgCheat11_Click);
+            // 
+            // dbgCheat12
+            // 
+            this.dbgCheat12.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat12.AutoCheck = false;
+            this.dbgCheat12.AutoEllipsis = true;
+            this.dbgCheat12.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat12.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat12.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat12.ImageKey = "othereyeball.png";
+            this.dbgCheat12.Location = new System.Drawing.Point(0, 456);
+            this.dbgCheat12.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat12.Name = "dbgCheat12";
+            this.dbgCheat12.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat12.Size = new System.Drawing.Size(209, 38);
+            this.dbgCheat12.TabIndex = 200;
+            this.dbgCheat12.Text = "🎭 Wilson!";
+            this.dbgCheat12.UseVisualStyleBackColor = false;
+            this.dbgCheat12.Click += new System.EventHandler(this.dbgCheat12_Click);
+            // 
+            // dbgCheat13
+            // 
+            this.dbgCheat13.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat13.AutoCheck = false;
+            this.dbgCheat13.AutoEllipsis = true;
+            this.dbgCheat13.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat13.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat13.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat13.ImageKey = "othereyeball.png";
+            this.dbgCheat13.Location = new System.Drawing.Point(0, 494);
+            this.dbgCheat13.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat13.Name = "dbgCheat13";
+            this.dbgCheat13.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat13.Size = new System.Drawing.Size(209, 38);
+            this.dbgCheat13.TabIndex = 200;
+            this.dbgCheat13.Text = "🥊 Disable Whack-Boxes";
+            this.dbgCheat13.UseVisualStyleBackColor = false;
+            this.dbgCheat13.Click += new System.EventHandler(this.dbgCheat13_Click);
+            // 
+            // dbgCheat14
+            // 
+            this.dbgCheat14.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat14.AutoCheck = false;
+            this.dbgCheat14.AutoEllipsis = true;
+            this.dbgCheat14.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat14.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat14.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat14.ImageKey = "othereyeball.png";
+            this.dbgCheat14.Location = new System.Drawing.Point(0, 532);
+            this.dbgCheat14.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat14.Name = "dbgCheat14";
+            this.dbgCheat14.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat14.Size = new System.Drawing.Size(209, 44);
+            this.dbgCheat14.TabIndex = 200;
+            this.dbgCheat14.Text = "🪄 Motion Blur";
+            this.dbgCheat14.UseVisualStyleBackColor = false;
+            this.dbgCheat14.Click += new System.EventHandler(this.dbgCheat14_Click);
+            // 
+            // dbgCheat15
+            // 
+            this.dbgCheat15.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat15.AutoCheck = false;
+            this.dbgCheat15.AutoEllipsis = true;
+            this.dbgCheat15.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat15.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat15.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat15.ImageKey = "othereyeball.png";
+            this.dbgCheat15.Location = new System.Drawing.Point(209, 0);
+            this.dbgCheat15.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat15.Name = "dbgCheat15";
+            this.dbgCheat15.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat15.Size = new System.Drawing.Size(210, 38);
+            this.dbgCheat15.TabIndex = 200;
+            this.dbgCheat15.Text = "👕 Costume";
+            this.dbgCheat15.UseVisualStyleBackColor = false;
+            this.dbgCheat15.Click += new System.EventHandler(this.dbgCheat15_Click);
+            // 
+            // dbgCheat16
+            // 
+            this.dbgCheat16.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat16.AutoCheck = false;
+            this.dbgCheat16.AutoEllipsis = true;
+            this.dbgCheat16.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat16.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat16.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat16.ImageKey = "othereyeball.png";
+            this.dbgCheat16.Location = new System.Drawing.Point(209, 38);
+            this.dbgCheat16.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat16.Name = "dbgCheat16";
+            this.dbgCheat16.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat16.Size = new System.Drawing.Size(210, 38);
+            this.dbgCheat16.TabIndex = 200;
+            this.dbgCheat16.Text = "🥷 Timeslice Ninja Kick";
+            this.dbgCheat16.UseVisualStyleBackColor = false;
+            this.dbgCheat16.Click += new System.EventHandler(this.dbgCheat16_Click);
+            // 
+            // dbgCheat17
+            // 
+            this.dbgCheat17.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat17.AutoCheck = false;
+            this.dbgCheat17.AutoEllipsis = true;
+            this.dbgCheat17.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat17.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat17.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat17.ImageKey = "othereyeball.png";
+            this.dbgCheat17.Location = new System.Drawing.Point(209, 76);
+            this.dbgCheat17.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat17.Name = "dbgCheat17";
+            this.dbgCheat17.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat17.Size = new System.Drawing.Size(210, 38);
+            this.dbgCheat17.TabIndex = 200;
+            this.dbgCheat17.Text = "🦘 Timeslice Jump";
+            this.dbgCheat17.UseVisualStyleBackColor = false;
+            this.dbgCheat17.Click += new System.EventHandler(this.dbgCheat17_Click);
+            // 
+            // dbgCheat18
+            // 
+            this.dbgCheat18.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat18.AutoCheck = false;
+            this.dbgCheat18.AutoEllipsis = true;
+            this.dbgCheat18.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat18.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat18.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat18.ImageKey = "othereyeball.png";
+            this.dbgCheat18.Location = new System.Drawing.Point(209, 114);
+            this.dbgCheat18.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat18.Name = "dbgCheat18";
+            this.dbgCheat18.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat18.Size = new System.Drawing.Size(210, 38);
+            this.dbgCheat18.TabIndex = 200;
+            this.dbgCheat18.Text = "💤 Insomnia";
+            this.dbgCheat18.UseVisualStyleBackColor = false;
+            this.dbgCheat18.Click += new System.EventHandler(this.dbgCheat18_Click);
+            // 
+            // dbgCheat19
+            // 
+            this.dbgCheat19.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat19.AutoCheck = false;
+            this.dbgCheat19.AutoEllipsis = true;
+            this.dbgCheat19.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat19.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat19.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat19.ImageKey = "othereyeball.png";
+            this.dbgCheat19.Location = new System.Drawing.Point(209, 152);
+            this.dbgCheat19.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat19.Name = "dbgCheat19";
+            this.dbgCheat19.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat19.Size = new System.Drawing.Size(210, 38);
+            this.dbgCheat19.TabIndex = 200;
+            this.dbgCheat19.Text = "🗝️ All Levels";
+            this.dbgCheat19.UseVisualStyleBackColor = false;
+            this.dbgCheat19.Click += new System.EventHandler(this.dbgCheat19_Click);
+            // 
+            // dbgCheat20
+            // 
+            this.dbgCheat20.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat20.AutoCheck = false;
+            this.dbgCheat20.AutoEllipsis = true;
+            this.dbgCheat20.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat20.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat20.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat20.ImageKey = "othereyeball.png";
+            this.dbgCheat20.Location = new System.Drawing.Point(209, 190);
+            this.dbgCheat20.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat20.Name = "dbgCheat20";
+            this.dbgCheat20.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat20.Size = new System.Drawing.Size(210, 38);
+            this.dbgCheat20.TabIndex = 200;
+            this.dbgCheat20.Text = "☀️ Alternative Shadows";
+            this.dbgCheat20.UseVisualStyleBackColor = false;
+            this.dbgCheat20.Click += new System.EventHandler(this.dbgCheat20_Click);
+            // 
+            // dbgCheat21
+            // 
+            this.dbgCheat21.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat21.AutoCheck = false;
+            this.dbgCheat21.AutoEllipsis = true;
+            this.dbgCheat21.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat21.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat21.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat21.ImageKey = "othereyeball.png";
+            this.dbgCheat21.Location = new System.Drawing.Point(209, 228);
+            this.dbgCheat21.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat21.Name = "dbgCheat21";
+            this.dbgCheat21.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat21.Size = new System.Drawing.Size(210, 38);
+            this.dbgCheat21.TabIndex = 200;
+            this.dbgCheat21.Text = "🖌️ Airbrushed Chars";
+            this.dbgCheat21.UseVisualStyleBackColor = false;
+            this.dbgCheat21.Click += new System.EventHandler(this.dbgCheat21_Click);
+            // 
+            // dbgCheat22
+            // 
+            this.dbgCheat22.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat22.AutoCheck = false;
+            this.dbgCheat22.AutoEllipsis = true;
+            this.dbgCheat22.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat22.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat22.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat22.ImageKey = "othereyeball.png";
+            this.dbgCheat22.Location = new System.Drawing.Point(209, 266);
+            this.dbgCheat22.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat22.Name = "dbgCheat22";
+            this.dbgCheat22.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat22.Size = new System.Drawing.Size(210, 38);
+            this.dbgCheat22.TabIndex = 200;
+            this.dbgCheat22.Text = "🕯 Near Focus";
+            this.dbgCheat22.UseVisualStyleBackColor = false;
+            this.dbgCheat22.Click += new System.EventHandler(this.dbgCheat22_Click);
+            // 
+            // dbgCheat23
+            // 
+            this.dbgCheat23.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat23.AutoCheck = false;
+            this.dbgCheat23.AutoEllipsis = true;
+            this.dbgCheat23.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat23.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat23.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat23.ImageKey = "othereyeball.png";
+            this.dbgCheat23.Location = new System.Drawing.Point(209, 304);
+            this.dbgCheat23.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat23.Name = "dbgCheat23";
+            this.dbgCheat23.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat23.Size = new System.Drawing.Size(210, 38);
+            this.dbgCheat23.TabIndex = 200;
+            this.dbgCheat23.Text = "🔦 Far Focus";
+            this.dbgCheat23.UseVisualStyleBackColor = false;
+            this.dbgCheat23.Click += new System.EventHandler(this.dbgCheat23_Click);
+            // 
+            // dbgCheat24
+            // 
+            this.dbgCheat24.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat24.AutoCheck = false;
+            this.dbgCheat24.AutoEllipsis = true;
+            this.dbgCheat24.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat24.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat24.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat24.ImageKey = "othereyeball.png";
+            this.dbgCheat24.Location = new System.Drawing.Point(209, 342);
+            this.dbgCheat24.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat24.Name = "dbgCheat24";
+            this.dbgCheat24.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat24.Size = new System.Drawing.Size(210, 38);
+            this.dbgCheat24.TabIndex = 200;
+            this.dbgCheat24.Text = "💡 Defocus";
+            this.dbgCheat24.UseVisualStyleBackColor = false;
+            this.dbgCheat24.Click += new System.EventHandler(this.dbgCheat24_Click);
+            // 
+            // dbgCheat25
+            // 
+            this.dbgCheat25.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat25.AutoCheck = false;
+            this.dbgCheat25.AutoEllipsis = true;
+            this.dbgCheat25.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat25.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat25.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat25.ImageKey = "othereyeball.png";
+            this.dbgCheat25.Location = new System.Drawing.Point(209, 380);
+            this.dbgCheat25.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat25.Name = "dbgCheat25";
+            this.dbgCheat25.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat25.Size = new System.Drawing.Size(210, 38);
+            this.dbgCheat25.TabIndex = 200;
+            this.dbgCheat25.Text = "👾 No Filtering";
+            this.dbgCheat25.UseVisualStyleBackColor = false;
+            this.dbgCheat25.Click += new System.EventHandler(this.dbgCheat25_Click);
+            // 
+            // dbgCheat26
+            // 
+            this.dbgCheat26.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat26.AutoCheck = false;
+            this.dbgCheat26.AutoEllipsis = true;
+            this.dbgCheat26.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat26.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat26.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat26.ImageKey = "othereyeball.png";
+            this.dbgCheat26.Location = new System.Drawing.Point(209, 418);
+            this.dbgCheat26.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat26.Name = "dbgCheat26";
+            this.dbgCheat26.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat26.Size = new System.Drawing.Size(210, 38);
+            this.dbgCheat26.TabIndex = 200;
+            this.dbgCheat26.Text = "🧊 Time Freeze";
+            this.dbgCheat26.UseVisualStyleBackColor = false;
+            this.dbgCheat26.Click += new System.EventHandler(this.dbgCheat26_Click);
+            // 
+            // dbgCheat27
+            // 
+            this.dbgCheat27.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat27.AutoCheck = false;
+            this.dbgCheat27.AutoEllipsis = true;
+            this.dbgCheat27.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat27.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat27.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat27.ImageKey = "othereyeball.png";
+            this.dbgCheat27.Location = new System.Drawing.Point(209, 456);
+            this.dbgCheat27.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat27.Name = "dbgCheat27";
+            this.dbgCheat27.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat27.Size = new System.Drawing.Size(210, 38);
+            this.dbgCheat27.TabIndex = 200;
+            this.dbgCheat27.Text = "🏀 Ball Mode";
+            this.dbgCheat27.UseVisualStyleBackColor = false;
+            this.dbgCheat27.Click += new System.EventHandler(this.dbgCheat27_Click);
+            // 
+            // dbgCheat28
+            // 
+            this.dbgCheat28.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat28.AutoCheck = false;
+            this.dbgCheat28.AutoEllipsis = true;
+            this.dbgCheat28.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat28.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat28.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat28.ImageKey = "othereyeball.png";
+            this.dbgCheat28.Location = new System.Drawing.Point(209, 494);
+            this.dbgCheat28.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat28.Name = "dbgCheat28";
+            this.dbgCheat28.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat28.Size = new System.Drawing.Size(210, 38);
+            this.dbgCheat28.TabIndex = 200;
+            this.dbgCheat28.Text = "💻 Show Debug Info";
+            this.dbgCheat28.UseVisualStyleBackColor = false;
+            this.dbgCheat28.Click += new System.EventHandler(this.dbgCheat28_Click);
+            // 
+            // dbgCheat29
+            // 
+            this.dbgCheat29.Appearance = System.Windows.Forms.Appearance.Button;
+            this.dbgCheat29.AutoCheck = false;
+            this.dbgCheat29.AutoEllipsis = true;
+            this.dbgCheat29.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dbgCheat29.Font = new System.Drawing.Font("Comic Sans MS", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.dbgCheat29.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.dbgCheat29.ImageKey = "othereyeball.png";
+            this.dbgCheat29.Location = new System.Drawing.Point(209, 532);
+            this.dbgCheat29.Margin = new System.Windows.Forms.Padding(0);
+            this.dbgCheat29.Name = "dbgCheat29";
+            this.dbgCheat29.Padding = new System.Windows.Forms.Padding(3, 0, 0, 0);
+            this.dbgCheat29.Size = new System.Drawing.Size(210, 44);
+            this.dbgCheat29.TabIndex = 200;
+            this.dbgCheat29.Text = "📷 Taz-Cam";
+            this.dbgCheat29.UseVisualStyleBackColor = false;
+            this.dbgCheat29.Click += new System.EventHandler(this.dbgCheat29_Click);
             // 
             // advancedTab
             // 
@@ -3212,7 +3905,7 @@
             this.tableLayoutPanel1Advanced.Name = "tableLayoutPanel1Advanced";
             this.tableLayoutPanel1Advanced.RowCount = 2;
             this.tableLayoutPanel1Advanced.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tableLayoutPanel1Advanced.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 52F));
+            this.tableLayoutPanel1Advanced.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 70F));
             this.tableLayoutPanel1Advanced.Size = new System.Drawing.Size(1070, 576);
             this.tableLayoutPanel1Advanced.TabIndex = 0;
             // 
@@ -3289,7 +3982,7 @@
             this.listViewActors.Location = new System.Drawing.Point(3, 3);
             this.listViewActors.MultiSelect = false;
             this.listViewActors.Name = "listViewActors";
-            this.listViewActors.Size = new System.Drawing.Size(1064, 518);
+            this.listViewActors.Size = new System.Drawing.Size(1064, 500);
             this.listViewActors.SmallImageList = this.actorIcons;
             this.listViewActors.TabIndex = 10;
             this.listViewActors.UseCompatibleStateImageBehavior = false;
@@ -3372,11 +4065,11 @@
             this.tableLayoutPanel11Advanced.Controls.Add(this.buttonNext, 2, 0);
             this.tableLayoutPanel11Advanced.Controls.Add(this.labelSelection, 0, 0);
             this.tableLayoutPanel11Advanced.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tableLayoutPanel11Advanced.Location = new System.Drawing.Point(3, 527);
+            this.tableLayoutPanel11Advanced.Location = new System.Drawing.Point(3, 509);
             this.tableLayoutPanel11Advanced.Name = "tableLayoutPanel11Advanced";
             this.tableLayoutPanel11Advanced.RowCount = 1;
             this.tableLayoutPanel11Advanced.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tableLayoutPanel11Advanced.Size = new System.Drawing.Size(1064, 46);
+            this.tableLayoutPanel11Advanced.Size = new System.Drawing.Size(1064, 64);
             this.tableLayoutPanel11Advanced.TabIndex = 0;
             // 
             // buttonPrev
@@ -3387,7 +4080,7 @@
             this.buttonPrev.ImageList = this.smallButtonIcons;
             this.buttonPrev.Location = new System.Drawing.Point(489, 3);
             this.buttonPrev.Name = "buttonPrev";
-            this.buttonPrev.Size = new System.Drawing.Size(40, 40);
+            this.buttonPrev.Size = new System.Drawing.Size(40, 58);
             this.buttonPrev.TabIndex = 20;
             this.buttonPrev.UseVisualStyleBackColor = true;
             this.buttonPrev.Click += new System.EventHandler(this.buttonPrev_Click);
@@ -3396,7 +4089,7 @@
             // 
             this.labelHint.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.labelHint.Font = new System.Drawing.Font("Comic Sans MS", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelHint.Location = new System.Drawing.Point(683, 0);
+            this.labelHint.Location = new System.Drawing.Point(683, 9);
             this.labelHint.Name = "labelHint";
             this.labelHint.Size = new System.Drawing.Size(276, 46);
             this.labelHint.TabIndex = 1;
@@ -3410,7 +4103,7 @@
             this.buttonNext.ImageList = this.smallButtonIcons;
             this.buttonNext.Location = new System.Drawing.Point(535, 3);
             this.buttonNext.Name = "buttonNext";
-            this.buttonNext.Size = new System.Drawing.Size(40, 40);
+            this.buttonNext.Size = new System.Drawing.Size(40, 58);
             this.buttonNext.TabIndex = 30;
             this.buttonNext.UseVisualStyleBackColor = true;
             this.buttonNext.Click += new System.EventHandler(this.buttonNext_Click);
@@ -3420,9 +4113,9 @@
             this.labelSelection.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.labelSelection.AutoSize = true;
             this.labelSelection.Font = new System.Drawing.Font("Comic Sans MS", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.labelSelection.Location = new System.Drawing.Point(181, 0);
+            this.labelSelection.Location = new System.Drawing.Point(181, 7);
             this.labelSelection.Name = "labelSelection";
-            this.labelSelection.Size = new System.Drawing.Size(123, 46);
+            this.labelSelection.Size = new System.Drawing.Size(123, 50);
             this.labelSelection.TabIndex = 0;
             this.labelSelection.Text = "Agent";
             // 
@@ -4027,8 +4720,8 @@
             // 
             // browseGame
             // 
-            this.browseGame.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.browseGame.BackColor = System.Drawing.Color.Transparent;
+            this.browseGame.Dock = System.Windows.Forms.DockStyle.Left;
             this.browseGame.Font = new System.Drawing.Font("Comic Sans MS", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.browseGame.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.browseGame.ImageKey = "shovel.png";
@@ -4045,8 +4738,8 @@
             // 
             // applyRegistry
             // 
-            this.applyRegistry.Anchor = System.Windows.Forms.AnchorStyles.Right;
             this.applyRegistry.BackColor = System.Drawing.Color.Transparent;
+            this.applyRegistry.Dock = System.Windows.Forms.DockStyle.Right;
             this.applyRegistry.Font = new System.Drawing.Font("Comic Sans MS", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.applyRegistry.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.applyRegistry.ImageKey = "greentick.png";
@@ -4779,6 +5472,9 @@
             this.tableLayoutPanelAchievements1.ResumeLayout(false);
             this.tableLayoutPanelAchievements11.ResumeLayout(false);
             this.trainerTab.ResumeLayout(false);
+            this.tableLayoutPanelTrainer0.ResumeLayout(false);
+            this.dbgCheatsTrainerGroup.ResumeLayout(false);
+            this.tableLayoutPanelTrainer00.ResumeLayout(false);
             this.advancedTab.ResumeLayout(false);
             this.actorsTrainerGroup.ResumeLayout(false);
             this.tableLayoutPanel1Advanced.ResumeLayout(false);
@@ -5089,6 +5785,39 @@
         private System.Windows.Forms.NumericUpDown numericUpDownTempAPI;
         private System.Windows.Forms.NumericUpDown numericUpDownTempSubs;
         private System.Windows.Forms.Button debugWindow;
+        private System.Windows.Forms.TableLayoutPanel tableLayoutPanelTrainer0;
+        private System.Windows.Forms.GroupBox dbgCheatsTrainerGroup;
+        private System.Windows.Forms.TableLayoutPanel tableLayoutPanelTrainer00;
+        private System.Windows.Forms.CheckBox dbgCheat00;
+        private System.Windows.Forms.CheckBox dbgCheat01;
+        private System.Windows.Forms.CheckBox dbgCheat02;
+        private System.Windows.Forms.CheckBox dbgCheat03;
+        private System.Windows.Forms.CheckBox dbgCheat04;
+        private System.Windows.Forms.CheckBox dbgCheat05;
+        private System.Windows.Forms.CheckBox dbgCheat06;
+        private System.Windows.Forms.CheckBox dbgCheat07;
+        private System.Windows.Forms.CheckBox dbgCheat08;
+        private System.Windows.Forms.CheckBox dbgCheat09;
+        private System.Windows.Forms.CheckBox dbgCheat10;
+        private System.Windows.Forms.CheckBox dbgCheat11;
+        private System.Windows.Forms.CheckBox dbgCheat12;
+        private System.Windows.Forms.CheckBox dbgCheat13;
+        private System.Windows.Forms.CheckBox dbgCheat14;
+        private System.Windows.Forms.CheckBox dbgCheat15;
+        private System.Windows.Forms.CheckBox dbgCheat16;
+        private System.Windows.Forms.CheckBox dbgCheat17;
+        private System.Windows.Forms.CheckBox dbgCheat18;
+        private System.Windows.Forms.CheckBox dbgCheat19;
+        private System.Windows.Forms.CheckBox dbgCheat20;
+        private System.Windows.Forms.CheckBox dbgCheat21;
+        private System.Windows.Forms.CheckBox dbgCheat22;
+        private System.Windows.Forms.CheckBox dbgCheat23;
+        private System.Windows.Forms.CheckBox dbgCheat24;
+        private System.Windows.Forms.CheckBox dbgCheat25;
+        private System.Windows.Forms.CheckBox dbgCheat26;
+        private System.Windows.Forms.CheckBox dbgCheat27;
+        private System.Windows.Forms.CheckBox dbgCheat28;
+        private System.Windows.Forms.CheckBox dbgCheat29;
     }
 }
 

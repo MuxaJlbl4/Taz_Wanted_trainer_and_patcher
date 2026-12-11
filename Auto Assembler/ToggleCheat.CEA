@@ -1,0 +1,12 @@
+005F6900: // toggle_cheat
+push 0x00
+push 0x00
+call 0047C360
+add esp, 0x08
+
+// Return
+ret
+
+
+00655510:
+db 01

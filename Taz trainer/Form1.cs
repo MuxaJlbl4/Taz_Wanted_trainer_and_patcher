@@ -1662,14 +1662,9 @@ namespace Taz_trainer
             }
             else
             {
-                // Check patches
-                byte[] check = { 0x00 };
-                check = checkAndRead((IntPtr)0x005F6B00, check, check.Length, new IntPtr());
-                if (check[0] == 0)
-                {
-                    message("'Advanced cheats' patch required");
+
+                if (CheckAdvancedCheats() == false)
                     return;
-                }
 
                 SingleCallInitialise();
                 
@@ -5225,13 +5220,8 @@ namespace Taz_trainer
         private void AdvancedActorCheat(bool state)
         {
             // Check patches
-            byte[] check = { 0x00 };
-            check = checkAndRead((IntPtr)0x005F6B00, check, check.Length, new IntPtr());
-            if (check[0] == 0)
-            {
-                message("'Advanced cheats' patch required");
+            if (CheckAdvancedCheats() == false)
                 return;
-            }
 
             SingleCallInitialise();
 
@@ -6036,12 +6026,7 @@ namespace Taz_trainer
         private void AchLockOptions()
         {
             // Lock some trainer features
-            invisibility.Enabled = false;
-            superBelchCan.Enabled = false;
-            superJump.Enabled = false;
-            freezeLevelTimer.Enabled = false;
-            gameSpeed.Enabled = false;
-            spitHack.Enabled = false;
+            cheatsTrainerGroup.Enabled = false;
 
             debugMenu.Enabled = false;
             flyCamera.Enabled = false;
@@ -6054,6 +6039,8 @@ namespace Taz_trainer
             bulldozerMode.Enabled = false;
             unsinkabilityMode.Enabled = false;
 
+            dbgCheatsTrainerGroup.Enabled = false;
+
             // Unlock achievements
             achievements.Enabled = true;
 
@@ -6062,13 +6049,8 @@ namespace Taz_trainer
 
         private void AchUnlockOptions()
         {
-            // Lock some trainer features
-            invisibility.Enabled = true;
-            superBelchCan.Enabled = true;
-            superJump.Enabled = true;
-            freezeLevelTimer.Enabled = true;
-            gameSpeed.Enabled = true;
-            spitHack.Enabled = true;
+            // Unlock some trainer features
+            cheatsTrainerGroup.Enabled = true;
 
             debugMenu.Enabled = true;
             flyCamera.Enabled = true;
@@ -6081,7 +6063,9 @@ namespace Taz_trainer
             bulldozerMode.Enabled = true;
             unsinkabilityMode.Enabled = true;
 
-            // Unlock achievements
+            dbgCheatsTrainerGroup.Enabled = true;
+
+            // Lock achievements
             achievements.Enabled = false;
 
             this.Text = "Taz Wanted · Trainer & Patcher";
@@ -6458,6 +6442,191 @@ namespace Taz_trainer
         {
             if (levelComboBox.SelectedIndex == 2)
                 playpenFix.Checked = true;
+        }
+
+        private bool CheckAdvancedCheats()
+        {
+            // Check patches
+            byte[] check = { 0x00 };
+            check = checkAndRead((IntPtr)0x005F6B00, check, check.Length, new IntPtr());
+            if (check[0] == 0)
+            {
+                message("'Advanced cheats' patch required");
+                return false;
+            }
+            return true;
+        }
+
+        private void ToggleCheat(byte cheat)
+        {
+            SingleCallInitialise();
+            // ToggleCheat.CEA
+            byte[] code = { 0x68, 0x00, 0x00, 0x00, 0x00, 0x68, 0x00, 0x00, 0x00, 0x00, 0xE8, 0x51, 0x5A, 0xE8, 0xFF, 0x83, 0xC4, 0x08, 0xC3 };
+            code[6] = cheat;
+            checkAndWrite((IntPtr)0x005F6900, code, code.Length, new IntPtr());
+
+            byte[] injectionFlag = { 0x01 };
+            checkAndWrite((IntPtr)0x00655510, injectionFlag, injectionFlag.Length, new IntPtr());
+        }
+
+        private void dbgCheat00_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(0);
+        }
+
+        private void dbgCheat01_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(1);
+        }
+
+        private void dbgCheat02_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(2);
+        }
+
+        private void dbgCheat03_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(3);
+        }
+
+        private void dbgCheat04_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(4);
+        }
+
+        private void dbgCheat05_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(5);
+        }
+
+        private void dbgCheat06_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(6);
+        }
+
+        private void dbgCheat07_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(7);
+        }
+
+        private void dbgCheat08_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(8);
+        }
+
+        private void dbgCheat09_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(9);
+        }
+
+        private void dbgCheat10_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(10);
+        }
+
+        private void dbgCheat11_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(11);
+        }
+
+        private void dbgCheat12_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(12);
+        }
+
+        private void dbgCheat13_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(13);
+        }
+
+        private void dbgCheat14_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(14);
+        }
+
+        private void dbgCheat15_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(15);
+        }
+
+        private void dbgCheat16_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(16);
+        }
+
+        private void dbgCheat17_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(17);
+        }
+
+        private void dbgCheat18_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(18);
+        }
+
+        private void dbgCheat19_Click(object sender, EventArgs e)
+        {
+            ToggleCheat(19);
+        }
+
+        private void dbgCheat20_Click(object sender, EventArgs e)
+        {
+            if (CheckAdvancedCheats())
+                ToggleCheat(20);
+        }
+
+        private void dbgCheat21_Click(object sender, EventArgs e)
+        {
+            if (CheckAdvancedCheats())
+                ToggleCheat(21);
+        }
+
+        private void dbgCheat22_Click(object sender, EventArgs e)
+        {
+            if (CheckAdvancedCheats())
+                ToggleCheat(22);
+        }
+
+        private void dbgCheat23_Click(object sender, EventArgs e)
+        {
+            if (CheckAdvancedCheats())
+                ToggleCheat(23);
+        }
+
+        private void dbgCheat24_Click(object sender, EventArgs e)
+        {
+            if (CheckAdvancedCheats())
+                ToggleCheat(24);
+        }
+
+        private void dbgCheat25_Click(object sender, EventArgs e)
+        {
+            if (CheckAdvancedCheats())
+                ToggleCheat(25);
+        }
+
+        private void dbgCheat26_Click(object sender, EventArgs e)
+        {
+            if (CheckAdvancedCheats())
+                ToggleCheat(26);
+        }
+
+        private void dbgCheat27_Click(object sender, EventArgs e)
+        {
+            if (CheckAdvancedCheats())
+                ToggleCheat(27);
+        }
+
+        private void dbgCheat28_Click(object sender, EventArgs e)
+        {
+            if (CheckAdvancedCheats())
+                ToggleCheat(28);
+        }
+
+        private void dbgCheat29_Click(object sender, EventArgs e)
+        {
+            if (CheckAdvancedCheats())
+                ToggleCheat(29);
         }
     }
 }
